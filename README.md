@@ -2,9 +2,9 @@
 
 This repository holds the analysis code and the aggregate results of a preregistered study. A chest radiograph classifier either releases an examination without review or refers it to a radiologist. The study asks how many examinations must be referred to keep missed critical findings at or below a set rate.
 
-**Endpoint.** Risk is the percentage of all patients whose examination was released (not referred) with at least one critical miss: a critical finding (pneumothorax, edema, pleural effusion, consolidation or pneumonia) that is positive in the reference labels but predicted negative. Each method's referral threshold is calibrated to risk targets of 8% (primary), 5% and 4%.
+**Endpoint.** Risk is the percentage of all patients whose examination was released (not referred) with at least one critical miss: a critical finding (pneumothorax, edema, pleural effusion, consolidation or pneumonia) that is positive in the reference labels but predicted negative. Each method's referral threshold is calibrated to risk targets of 8% (primary), 5% and 4%. The release-all risk is the risk when every examination is released. The protocol and the code call a released examination "answered" (`answered()`, `answer_all_risk`) and the release-all risk the answer-all critical-miss rate.
 
-**Methods compared.** Seven referral methods share the same data, classifiers and calibration procedure: an uncertainty-based referral gate, abnormality-based triage (1 − p(No Finding)), and five established referral methods (maximum softmax probability, mean entropy, conformal ambiguity, conformal triage, and Mozannar–Sontag learning to defer). A four-signal extension of the uncertainty gate is run as an ablation, so some tables and figures show eight methods.
+**Methods compared.** Seven referral methods share the same data, classifiers and calibration procedure: uncertainty-based referral (the uncertainty gate, called U-gate in the protocol), abnormality triage (1 − p(No Finding)), and five established referral methods (maximum softmax probability, mean entropy, conformal ambiguity, conformal triage, and Mozannar–Sontag learning to defer). The four-signal gate, an extension of the uncertainty gate, is run as an ablation, so some tables and figures show eight methods.
 
 ## Registration
 
@@ -27,17 +27,17 @@ The addendum also names a git commit (`65b7f12`) and tag (`protocol-locked`) fro
 
 | Role | Patients | Use |
 |---|---|---|
-| FIT | 19,962 | Classifier heads (patients used in earlier analyses) |
+| FIT | 19,962 | Classifier heads (patients from the earlier exploratory work) |
 | TUNE | 487 | Regularization and temperature (official validation split) |
 | GATE-FIT | 5,000 | Learned referral scores, threshold grid, targets |
 | CALIBRATION | 5,000 (4,955 with images) | Threshold selection |
 | PRIMARY TEST | 8,000 (7,971 with images) | Confirmatory evaluation |
 
-GATE-FIT, CALIBRATION and PRIMARY TEST were drawn in a label-blind hash order from patients not in any recorded earlier analysis, and the primary test list was sealed before any model was fitted. The secondary cohorts are the official MIMIC-CXR test split (289 patients; it overlaps an earlier exploratory analysis, so it is not independent) and the NIH official test list (2,586 patients), with local recalibration on 5,789 other NIH patients.
+GATE-FIT, CALIBRATION and PRIMARY TEST were drawn in a label-blind hash order from patients not recorded in the earlier exploratory work, and the primary test list was sealed before any model was fitted. The secondary cohorts are the official MIMIC-CXR test split (the 289 of its 293 patients with a frontal image; 184 of the 293 were in the earlier exploratory work, so it is not independent) and the NIH ChestX-ray14 official test list (2,586 patients), with local recalibration on the 5,789 training-list NIH patients from the earlier exploratory work.
 
 **Models.** Backbone A, the primary model, uses frozen BiomedCLIP image features, BiomedBERT features of the clinical history where one is available, and a logistic head per finding. Backbone B is a DenseNet-121 fine-tuned on FIT. External cohorts use Backbone A with image-only heads.
 
-**Calibration and statistics.** Thresholds are chosen with Learn then Test (Hoeffding–Bentkus p-values, fixed-sequence testing, δ = 0.10) over 201 candidate thresholds. Conformal risk control and the plain empirical threshold are run on the same grid for comparison. Confidence intervals come from 10,000 paired bootstrap replicates (seed 20261208), and the p-values for the five established comparators are Holm-adjusted.
+**Calibration and statistics.** Thresholds are chosen with Learn then Test (Hoeffding–Bentkus p-values, fixed-sequence testing, δ = 0.10) over 201 candidate thresholds. Conformal risk control and the empirical threshold are run on the same grid for comparison. Confidence intervals come from 10,000 paired bootstrap replicates (seed 20261208), and the p-values for the five established comparators are Holm-adjusted.
 
 ## Repository layout
 
@@ -100,7 +100,7 @@ sha256sum analysis/r1_locked_test.py analysis/r1_fit_calibrate.py analysis/r1_co
 
 - The three registered files are identical, byte for byte, to the hashed versions. In the other scripts and notebooks, only usage lines, comments, local paths and notebook instructions and messages were edited after the run; the computations are unchanged. Run manifests record the code hashes at run time, so they can differ from the files here.
 - The registration documents use the code folder's original name, `revision/`. The protocol identifier `ARG-JMI-R1` appears in the registered documents, the code and the result files, and stays as it is because those files are hash-recorded.
-- An earlier exploratory analysis on part of these data shaped the design. Its patients were excluded from the primary test cohort as far as the records allow, and none of its results are used here.
+- Earlier unpublished exploratory work on part of these data shaped the design. Its patients were excluded from all test cohorts except the official MIMIC-CXR test split, as far as the records allow, and none of its results are used here.
 - A full rerun from the images needs credentialed PhysioNet access to MIMIC-CXR-JPG, MIMIC-CXR and MIMIC-IV. Each notebook lists the inputs it expects.
 
 ## License
