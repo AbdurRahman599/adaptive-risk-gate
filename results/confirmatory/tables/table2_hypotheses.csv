@@ -1,0 +1,37 @@
+row,hypothesis,estimate,95% CI / bound,p (Holm),realized risk uncertainty gate vs comparator,met
+A / MIMIC primary test (confirmatory),H1 risk <= 0.08,0.0721,upper 0.0769,,,True
+A / MIMIC primary test (confirmatory),H1 risk <= 0.04,0.0335,upper 0.0369,,,True
+A / MIMIC primary test (confirmatory),H1 risk <= 0.05,0.0424,upper 0.0462,,,True
+A / MIMIC primary test (confirmatory),"H2 referrals vs ABN (per 1,000)",-13.5,"[-20.4, -6.8]",,0.0721 vs 0.0744,True
+A / MIMIC primary test (confirmatory),"H3 referrals vs MSP (per 1,000)",-142.9,"[-154.9, -131.1]",0.0010,0.0721 vs 0.0725,True
+A / MIMIC primary test (confirmatory),"H3 referrals vs ENT (per 1,000)",0.6,"[-6.4, 7.7]",0.8852,0.0721 vs 0.0768,False
+A / MIMIC primary test (confirmatory),"H3 referrals vs AMB (per 1,000)",-293.6,"[-307.7, -279.5]",0.0010,0.0721 vs 0.0647,True
+A / MIMIC primary test (confirmatory),"H3 referrals vs CTRI (per 1,000)",-9.8,"[-15.9, -3.8]",0.0042,0.0721 vs 0.0700,True
+A / MIMIC primary test (confirmatory),"H3 referrals vs MSL2D (per 1,000)",-10.9,"[-18.4, -3.5]",0.0080,0.0721 vs 0.0729,True
+A / MIMIC official test,H1 risk <= 0.08,0.1041,upper 0.1155,,,False
+A / MIMIC official test,H1 risk <= 0.04,0.0191,upper 0.0243,,,True
+A / MIMIC official test,H1 risk <= 0.05,0.0303,upper 0.0370,,,True
+A / MIMIC official test,"H2 referrals vs ABN (per 1,000)",-80.0,"[-110.1, -48.9]",,0.1041 vs 0.0929,True
+A / MIMIC official test,"H3 referrals vs MSP (per 1,000)",-24.4,"[-54.9, 7.1]",0.2628,0.1041 vs 0.1324,False
+A / MIMIC official test,"H3 referrals vs ENT (per 1,000)",-57.6,"[-84.5, -29.9]",0.0012,0.1041 vs 0.1021,True
+A / MIMIC official test,"H3 referrals vs AMB (per 1,000)",-30.3,"[-93.2, 27.3]",0.3128,0.1041 vs 0.1604,False
+A / MIMIC official test,"H3 referrals vs CTRI (per 1,000)",-87.9,"[-116.9, -58.2]",0.0010,0.1041 vs 0.0807,True
+A / MIMIC official test,"H3 referrals vs MSL2D (per 1,000)",-109.0,"[-136.0, -82.3]",0.0010,0.1041 vs 0.0794,True
+B / MIMIC primary test,H1 risk <= 0.08,0.0716,upper 0.0764,,,True
+B / MIMIC primary test,H1 risk <= 0.04,0.0346,upper 0.0381,,,True
+B / MIMIC primary test,H1 risk <= 0.05,0.0439,upper 0.0478,,,True
+B / MIMIC primary test,"H2 referrals vs ABN (per 1,000)",-34.4,"[-42.2, -26.6]",,0.0716 vs 0.0729,True
+B / MIMIC primary test,"H3 referrals vs MSP (per 1,000)",-115.7,"[-126.6, -104.8]",0.0010,0.0716 vs 0.0689,True
+B / MIMIC primary test,"H3 referrals vs ENT (per 1,000)",-16.4,"[-23.3, -9.5]",0.0010,0.0716 vs 0.0699,True
+B / MIMIC primary test,"H3 referrals vs AMB (per 1,000)",-280.9,"[-294.7, -267.0]",0.0010,0.0716 vs 0.0677,True
+B / MIMIC primary test,"H3 referrals vs CTRI (per 1,000)",-25.1,"[-32.6, -17.6]",0.0010,0.0716 vs 0.0720,True
+B / MIMIC primary test,"H3 referrals vs MSL2D (per 1,000)",-9.5,"[-16.4, -2.6]",0.0082,0.0716 vs 0.0743,True
+B / MIMIC official test,H1 risk <= 0.08,0.1133,upper 0.1250,,,False
+B / MIMIC official test,H1 risk <= 0.04,0.0356,upper 0.0425,,,False
+B / MIMIC official test,H1 risk <= 0.05,0.0533,upper 0.0617,,,False
+B / MIMIC official test,"H2 referrals vs ABN (per 1,000)",-64.5,"[-96.5, -31.3]",,0.1133 vs 0.1120,True
+B / MIMIC official test,"H3 referrals vs MSP (per 1,000)",-29.3,"[-64.1, 5.5]",0.0996,0.1133 vs 0.1406,False
+B / MIMIC official test,"H3 referrals vs ENT (per 1,000)",-91.2,"[-120.6, -61.4]",0.0010,0.1133 vs 0.0912,True
+B / MIMIC official test,"H3 referrals vs AMB (per 1,000)",-65.9,"[-123.1, -11.3]",0.0372,0.1133 vs 0.1636,True
+B / MIMIC official test,"H3 referrals vs CTRI (per 1,000)",-102.1,"[-137.0, -64.8]",0.0010,0.1133 vs 0.0965,True
+B / MIMIC official test,"H3 referrals vs MSL2D (per 1,000)",-95.8,"[-121.2, -69.6]",0.0010,0.1133 vs 0.0929,True

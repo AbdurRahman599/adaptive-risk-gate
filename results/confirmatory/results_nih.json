@@ -1,0 +1,5548 @@
+{
+ "cohort": {
+  "n_test_all": 2797,
+  "n_test_excluded_exploratory": 211,
+  "n_test": 2586,
+  "n_recal": 5789,
+  "encoder_check": {
+   "n_same_images": 211,
+   "max_abs_diff": 1.52587890625e-05,
+   "min_cosine": 0.9999998211860657
+  },
+  "recal_answer_all_risk": {
+   "K_primary": 0.04698566246329245,
+   "K_earlier4": 0.027984107790637414,
+   "K_ptx": 0.009673518742442563
+  }
+ },
+ "pre_label_record": {
+  "decisions_sha256": "7108256aa3a15f88739c74132e066c86f9b818ed514467cc62ebe0c5161efa74",
+  "n_rules": 309,
+  "cohort": {
+   "n_test_all": 2797,
+   "n_test_excluded_exploratory": 211,
+   "n_test": 2586,
+   "n_recal": 5789,
+   "encoder_check": {
+    "n_same_images": 211,
+    "max_abs_diff": 1.52587890625e-05,
+    "min_cosine": 0.9999998211860657
+   },
+   "recal_answer_all_risk": {
+    "K_primary": 0.04698566246329245,
+    "K_earlier4": 0.027984107790637414,
+    "K_ptx": 0.009673518742442563
+   }
+  },
+  "local_rules_sha256": "947fa79b780d13e725a8d1791cbace7dfb8c506dc22168a0778b6558d4eee944"
+ },
+ "answer_all_risk": {
+  "K_primary": 0.048337200309358085,
+  "K_earlier4": 0.0328692962103635,
+  "K_ptx": 0.008894044856921888
+ },
+ "recalibration_report": [
+  {
+   "task": "K_primary",
+   "method": "UGATE",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "UGATE",
+   "alpha": 0.04,
+   "index": 164,
+   "recal_referral": 0.06771463119709797,
+   "recal_risk": 0.03506650544135429
+  },
+  {
+   "task": "K_primary",
+   "method": "UGATE",
+   "alpha": 0.05,
+   "index": 194,
+   "recal_referral": 0.008291587493522212,
+   "recal_risk": 0.044740024183796856
+  },
+  {
+   "task": "K_primary",
+   "method": "ABN",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "ABN",
+   "alpha": 0.04,
+   "index": 155,
+   "recal_referral": 0.0713422007255139,
+   "recal_risk": 0.03523924684746934
+  },
+  {
+   "task": "K_primary",
+   "method": "ABN",
+   "alpha": 0.05,
+   "index": 183,
+   "recal_referral": 0.013646571083088643,
+   "recal_risk": 0.044740024183796856
+  },
+  {
+   "task": "K_primary",
+   "method": "MSP",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "MSP",
+   "alpha": 0.04,
+   "index": 149,
+   "recal_referral": 0.1347382967697357,
+   "recal_risk": 0.03523924684746934
+  },
+  {
+   "task": "K_primary",
+   "method": "MSP",
+   "alpha": 0.05,
+   "index": 191,
+   "recal_referral": 0.019347037484885088,
+   "recal_risk": 0.04456728277768181
+  },
+  {
+   "task": "K_primary",
+   "method": "ENT",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "ENT",
+   "alpha": 0.04,
+   "index": 161,
+   "recal_referral": 0.08360684055968215,
+   "recal_risk": 0.03437553981689411
+  },
+  {
+   "task": "K_primary",
+   "method": "ENT",
+   "alpha": 0.05,
+   "index": 191,
+   "recal_referral": 0.01865607186042495,
+   "recal_risk": 0.04456728277768181
+  },
+  {
+   "task": "K_primary",
+   "method": "AMB",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "AMB",
+   "alpha": 0.04,
+   "index": 171,
+   "recal_referral": 0.16462256002763864,
+   "recal_risk": 0.03489376403523925
+  },
+  {
+   "task": "K_primary",
+   "method": "AMB",
+   "alpha": 0.05,
+   "index": 197,
+   "recal_referral": 0.027984107790637425,
+   "recal_risk": 0.044049058559336676
+  },
+  {
+   "task": "K_primary",
+   "method": "CTRI",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "CTRI",
+   "alpha": 0.04,
+   "index": 159,
+   "recal_referral": 0.09017101399205385,
+   "recal_risk": 0.03506650544135429
+  },
+  {
+   "task": "K_primary",
+   "method": "CTRI",
+   "alpha": 0.05,
+   "index": 190,
+   "recal_referral": 0.01917429607877008,
+   "recal_risk": 0.044394541371566766
+  },
+  {
+   "task": "K_primary",
+   "method": "MSL2D",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "MSL2D",
+   "alpha": 0.04,
+   "index": 189,
+   "recal_referral": 0.0763517015028502,
+   "recal_risk": 0.03489376403523925
+  },
+  {
+   "task": "K_primary",
+   "method": "MSL2D",
+   "alpha": 0.05,
+   "index": 199,
+   "recal_referral": 0.012782864052513387,
+   "recal_risk": 0.04456728277768181
+  },
+  {
+   "task": "K_primary",
+   "method": "SIG4",
+   "alpha": 0.08,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.04698566246329245
+  },
+  {
+   "task": "K_primary",
+   "method": "SIG4",
+   "alpha": 0.04,
+   "index": 189,
+   "recal_referral": 0.06546899291760233,
+   "recal_risk": 0.03506650544135429
+  },
+  {
+   "task": "K_primary",
+   "method": "SIG4",
+   "alpha": 0.05,
+   "index": 197,
+   "recal_referral": 0.01381931248920365,
+   "recal_risk": 0.04387631715322163
+  },
+  {
+   "task": "K_earlier4",
+   "method": "UGATE",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "UGATE",
+   "alpha": 0.03,
+   "index": 191,
+   "recal_referral": 0.013646571083088643,
+   "recal_risk": 0.02573846951114182
+  },
+  {
+   "task": "K_earlier4",
+   "method": "UGATE",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "ABN",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "ABN",
+   "alpha": 0.03,
+   "index": 182,
+   "recal_referral": 0.0145102781136639,
+   "recal_risk": 0.025911210917256868
+  },
+  {
+   "task": "K_earlier4",
+   "method": "ABN",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "MSP",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "MSP",
+   "alpha": 0.03,
+   "index": 191,
+   "recal_referral": 0.019347037484885088,
+   "recal_risk": 0.025911210917256868
+  },
+  {
+   "task": "K_earlier4",
+   "method": "MSP",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "ENT",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "ENT",
+   "alpha": 0.03,
+   "index": 191,
+   "recal_referral": 0.01865607186042495,
+   "recal_risk": 0.025911210917256868
+  },
+  {
+   "task": "K_earlier4",
+   "method": "ENT",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "AMB",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "AMB",
+   "alpha": 0.03,
+   "index": 195,
+   "recal_referral": 0.04163067887372607,
+   "recal_risk": 0.025565728105026775
+  },
+  {
+   "task": "K_earlier4",
+   "method": "AMB",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "CTRI",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "CTRI",
+   "alpha": 0.03,
+   "index": 183,
+   "recal_referral": 0.022110899982725862,
+   "recal_risk": 0.02539298669891173
+  },
+  {
+   "task": "K_earlier4",
+   "method": "CTRI",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "MSL2D",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "MSL2D",
+   "alpha": 0.03,
+   "index": 198,
+   "recal_referral": 0.018483330454309943,
+   "recal_risk": 0.02573846951114182
+  },
+  {
+   "task": "K_earlier4",
+   "method": "MSL2D",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "SIG4",
+   "alpha": 0.06,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_earlier4",
+   "method": "SIG4",
+   "alpha": 0.03,
+   "index": 195,
+   "recal_referral": 0.016064950768699293,
+   "recal_risk": 0.025911210917256868
+  },
+  {
+   "task": "K_earlier4",
+   "method": "SIG4",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.027984107790637414
+  },
+  {
+   "task": "K_ptx",
+   "method": "UGATE",
+   "alpha": 0.007,
+   "index": 154,
+   "recal_referral": 0.1786146139229573,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "UGATE",
+   "alpha": 0.004,
+   "index": 92,
+   "recal_referral": 0.6130592503022975,
+   "recal_risk": 0.002245638279495595
+  },
+  {
+   "task": "K_ptx",
+   "method": "UGATE",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "ABN",
+   "alpha": 0.007,
+   "index": 138,
+   "recal_referral": 0.12713767490067374,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "ABN",
+   "alpha": 0.004,
+   "index": 87,
+   "recal_referral": 0.34479184660563134,
+   "recal_risk": 0.0024183796856106408
+  },
+  {
+   "task": "K_ptx",
+   "method": "ABN",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "MSP",
+   "alpha": 0.007,
+   "index": 105,
+   "recal_referral": 0.313352910692693,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "MSP",
+   "alpha": 0.004,
+   "index": 67,
+   "recal_referral": 0.5192606667818276,
+   "recal_risk": 0.0024183796856106408
+  },
+  {
+   "task": "K_ptx",
+   "method": "MSP",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "ENT",
+   "alpha": 0.007,
+   "index": 144,
+   "recal_referral": 0.1333563655208153,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "ENT",
+   "alpha": 0.004,
+   "index": 101,
+   "recal_referral": 0.2969424771117637,
+   "recal_risk": 0.0024183796856106408
+  },
+  {
+   "task": "K_ptx",
+   "method": "ENT",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "AMB",
+   "alpha": 0.007,
+   "index": 120,
+   "recal_referral": 0.39177750906892383,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "AMB",
+   "alpha": 0.004,
+   "index": 77,
+   "recal_referral": 0.6583174987044395,
+   "recal_risk": 0.0024183796856106408
+  },
+  {
+   "task": "K_ptx",
+   "method": "AMB",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "CTRI",
+   "alpha": 0.007,
+   "index": 175,
+   "recal_referral": 0.11089998272585944,
+   "recal_risk": 0.0048367593712212815
+  },
+  {
+   "task": "K_ptx",
+   "method": "CTRI",
+   "alpha": 0.004,
+   "index": 130,
+   "recal_referral": 0.5011228191397479,
+   "recal_risk": 0.0024183796856106408
+  },
+  {
+   "task": "K_ptx",
+   "method": "CTRI",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "MSL2D",
+   "alpha": 0.007,
+   "index": 170,
+   "recal_referral": 0.11176368975643458,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "MSL2D",
+   "alpha": 0.004,
+   "index": 142,
+   "recal_referral": 0.4772845050958715,
+   "recal_risk": 0.002245638279495595
+  },
+  {
+   "task": "K_ptx",
+   "method": "MSL2D",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  },
+  {
+   "task": "K_ptx",
+   "method": "SIG4",
+   "alpha": 0.007,
+   "index": 152,
+   "recal_referral": 0.2141993435826568,
+   "recal_risk": 0.005009500777336327
+  },
+  {
+   "task": "K_ptx",
+   "method": "SIG4",
+   "alpha": 0.004,
+   "index": 92,
+   "recal_referral": 0.5703921229918811,
+   "recal_risk": 0.0024183796856106408
+  },
+  {
+   "task": "K_ptx",
+   "method": "SIG4",
+   "alpha": 0.05,
+   "index": 200,
+   "recal_referral": 0.0,
+   "recal_risk": 0.009673518742442563
+  }
+ ],
+ "rules": {
+  "source|K_primary|UGATE|ltt|0.08": {
+   "referral": 0.10131477184841453,
+   "referral_ci": [
+    0.08971384167671204,
+    0.11291570216417313
+   ],
+   "risk": 0.02088167053364269,
+   "risk_ci": [
+    0.015467904508113861,
+    0.026682134717702866
+   ],
+   "risk_upper95_one_sided": 0.025908740237355232,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|crc|0.08": {
+   "referral": 0.09164733178654294,
+   "referral_ci": [
+    0.08081980049610138,
+    0.10286156088113785
+   ],
+   "risk": 0.022815158546017015,
+   "risk_ci": [
+    0.01740139164030552,
+    0.029002320021390915
+   ],
+   "risk_upper95_one_sided": 0.02784222736954689,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|naive|0.08": {
+   "referral": 0.09164733178654294,
+   "referral_ci": [
+    0.08081980049610138,
+    0.10286156088113785
+   ],
+   "risk": 0.022815158546017015,
+   "risk_ci": [
+    0.01740139164030552,
+    0.029002320021390915
+   ],
+   "risk_upper95_one_sided": 0.02784222736954689,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|ltt|0.04": {
+   "referral": 0.205723124516628,
+   "referral_ci": [
+    0.19064192473888397,
+    0.22119103372097015
+   ],
+   "risk": 0.01237432327919567,
+   "risk_ci": [
+    0.008120649494230747,
+    0.017014695331454277
+   ],
+   "risk_upper95_one_sided": 0.016241298988461494,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|crc|0.04": {
+   "referral": 0.1871616395978345,
+   "referral_ci": [
+    0.17285382747650146,
+    0.20224285125732422
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|naive|0.04": {
+   "referral": 0.1871616395978345,
+   "referral_ci": [
+    0.17285382747650146,
+    0.20224285125732422
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|ltt|0.05": {
+   "referral": 0.17556071152358854,
+   "referral_ci": [
+    0.16125290095806122,
+    0.19025522470474243
+   ],
+   "risk": 0.013534416086620264,
+   "risk_ci": [
+    0.009280742146074772,
+    0.0181747879832983
+   ],
+   "risk_upper95_one_sided": 0.01740139164030552,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|crc|0.05": {
+   "referral": 0.15081206496519717,
+   "referral_ci": [
+    0.13727764785289764,
+    0.16434648633003235
+   ],
+   "risk": 0.016241299303944315,
+   "risk_ci": [
+    0.011600928381085396,
+    0.021268367767333984
+   ],
+   "risk_upper95_one_sided": 0.02049497328698635,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|UGATE|naive|0.05": {
+   "referral": 0.1492652745552978,
+   "referral_ci": [
+    0.13573086261749268,
+    0.1627996861934662
+   ],
+   "risk": 0.016241299303944315,
+   "risk_ci": [
+    0.011600928381085396,
+    0.021268367767333984
+   ],
+   "risk_upper95_one_sided": 0.02049497328698635,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|ltt|0.08": {
+   "referral": 0.10866202629543698,
+   "referral_ci": [
+    0.09706109762191772,
+    0.12064965069293976
+   ],
+   "risk": 0.02320185614849188,
+   "risk_ci": [
+    0.01740139164030552,
+    0.029389018192887306
+   ],
+   "risk_upper95_one_sided": 0.02822892554104328,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|crc|0.08": {
+   "referral": 0.09860788863109049,
+   "referral_ci": [
+    0.08700696378946304,
+    0.11020881682634354
+   ],
+   "risk": 0.025908739365815933,
+   "risk_ci": [
+    0.02010827511548996,
+    0.03248259797692299
+   ],
+   "risk_upper95_one_sided": 0.031322505325078964,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|naive|0.08": {
+   "referral": 0.09435421500386698,
+   "referral_ci": [
+    0.08313998579978943,
+    0.10595514625310898
+   ],
+   "risk": 0.026295436968290797,
+   "risk_ci": [
+    0.02049497328698635,
+    0.03286929801106453
+   ],
+   "risk_upper95_one_sided": 0.031709201633930206,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|ltt|0.04": {
+   "referral": 0.21771075019334885,
+   "referral_ci": [
+    0.20224285125732422,
+    0.2335653454065323
+   ],
+   "risk": 0.01160092807424594,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.015854600816965103
+   ],
+   "risk_upper95_one_sided": 0.01508120633661747,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|crc|0.04": {
+   "referral": 0.1867749419953596,
+   "referral_ci": [
+    0.17208042740821838,
+    0.20185615122318268
+   ],
+   "risk": 0.01237432327919567,
+   "risk_ci": [
+    0.008507347665727139,
+    0.016627997159957886
+   ],
+   "risk_upper95_one_sided": 0.016241298988461494,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|naive|0.04": {
+   "referral": 0.1867749419953596,
+   "referral_ci": [
+    0.17208042740821838,
+    0.20185615122318268
+   ],
+   "risk": 0.01237432327919567,
+   "risk_ci": [
+    0.008507347665727139,
+    0.016627997159957886
+   ],
+   "risk_upper95_one_sided": 0.016241298988461494,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|ltt|0.05": {
+   "referral": 0.16279969064191802,
+   "referral_ci": [
+    0.1488785743713379,
+    0.1767304655164479
+   ],
+   "risk": 0.015081206496519721,
+   "risk_ci": [
+    0.010440835729241371,
+    0.02010827511548996
+   ],
+   "risk_upper95_one_sided": 0.019334880635142326,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|crc|0.05": {
+   "referral": 0.15274555297757153,
+   "referral_ci": [
+    0.13921113312244415,
+    0.16627997159957886
+   ],
+   "risk": 0.016241299303944315,
+   "risk_ci": [
+    0.011600928381085396,
+    0.021268367767333984
+   ],
+   "risk_upper95_one_sided": 0.02049497328698635,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ABN|naive|0.05": {
+   "referral": 0.15274555297757153,
+   "referral_ci": [
+    0.13921113312244415,
+    0.16627997159957886
+   ],
+   "risk": 0.016241299303944315,
+   "risk_ci": [
+    0.011600928381085396,
+    0.021268367767333984
+   ],
+   "risk_upper95_one_sided": 0.02049497328698635,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|ltt|0.08": {
+   "referral": 0.21887084300077342,
+   "referral_ci": [
+    0.20340293645858765,
+    0.2347254455089569
+   ],
+   "risk": 0.02474864655839134,
+   "risk_ci": [
+    0.018948182463645935,
+    0.030935809016227722
+   ],
+   "risk_upper95_one_sided": 0.02977571450173855,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|crc|0.08": {
+   "referral": 0.1875483372003094,
+   "referral_ci": [
+    0.17285382747650146,
+    0.20262953639030457
+   ],
+   "risk": 0.027842227378190254,
+   "risk_ci": [
+    0.021655065938830376,
+    0.034416086971759796
+   ],
+   "risk_upper95_one_sided": 0.03325599431991577,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|naive|0.08": {
+   "referral": 0.1875483372003094,
+   "referral_ci": [
+    0.17285382747650146,
+    0.20262953639030457
+   ],
+   "risk": 0.027842227378190254,
+   "risk_ci": [
+    0.021655065938830376,
+    0.034416086971759796
+   ],
+   "risk_upper95_one_sided": 0.03325599431991577,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|ltt|0.04": {
+   "referral": 0.38515081206496515,
+   "referral_ci": [
+    0.3669760227203369,
+    0.4040989875793457
+   ],
+   "risk": 0.012761020881670533,
+   "risk_ci": [
+    0.008507347665727139,
+    0.01740139164030552
+   ],
+   "risk_upper95_one_sided": 0.016627997159957886,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|crc|0.04": {
+   "referral": 0.35653518948182517,
+   "referral_ci": [
+    0.33836039900779724,
+    0.3750966787338257
+   ],
+   "risk": 0.014307811291569992,
+   "risk_ci": [
+    0.01005413755774498,
+    0.019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.0181747879832983,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|naive|0.04": {
+   "referral": 0.35653518948182517,
+   "referral_ci": [
+    0.33836039900779724,
+    0.3750966787338257
+   ],
+   "risk": 0.014307811291569992,
+   "risk_ci": [
+    0.01005413755774498,
+    0.019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.0181747879832983,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|ltt|0.05": {
+   "referral": 0.33023975251353443,
+   "referral_ci": [
+    0.3128383457660675,
+    0.3484145402908325
+   ],
+   "risk": 0.016627996906419182,
+   "risk_ci": [
+    0.011987625621259212,
+    0.021655065938830376
+   ],
+   "risk_upper95_one_sided": 0.020881671458482742,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|crc|0.05": {
+   "referral": 0.30201082753286934,
+   "referral_ci": [
+    0.28460943698883057,
+    0.31979891657829285
+   ],
+   "risk": 0.018561484918793503,
+   "risk_ci": [
+    0.013534416444599628,
+    0.023975251242518425
+   ],
+   "risk_upper95_one_sided": 0.02320185676217079,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSP|naive|0.05": {
+   "referral": 0.30201082753286934,
+   "referral_ci": [
+    0.28460943698883057,
+    0.31979891657829285
+   ],
+   "risk": 0.018561484918793503,
+   "risk_ci": [
+    0.013534416444599628,
+    0.023975251242518425
+   ],
+   "risk_upper95_one_sided": 0.02320185676217079,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|ltt|0.08": {
+   "referral": 0.10943542150038665,
+   "referral_ci": [
+    0.09783449023962021,
+    0.12142305076122284
+   ],
+   "risk": 0.02242846094354215,
+   "risk_ci": [
+    0.017014695331454277,
+    0.028615621849894524
+   ],
+   "risk_upper95_one_sided": 0.0274555291980505,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|crc|0.08": {
+   "referral": 0.10015467904098996,
+   "referral_ci": [
+    0.08855374902486801,
+    0.1117556095123291
+   ],
+   "risk": 0.02474864655839134,
+   "risk_ci": [
+    0.018948182463645935,
+    0.030935809016227722
+   ],
+   "risk_upper95_one_sided": 0.02977571450173855,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|naive|0.08": {
+   "referral": 0.10015467904098996,
+   "referral_ci": [
+    0.08855374902486801,
+    0.1117556095123291
+   ],
+   "risk": 0.02474864655839134,
+   "risk_ci": [
+    0.018948182463645935,
+    0.030935809016227722
+   ],
+   "risk_upper95_one_sided": 0.02977571450173855,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|ltt|0.04": {
+   "referral": 0.22969837587006958,
+   "referral_ci": [
+    0.21384377777576447,
+    0.24593967199325562
+   ],
+   "risk": 0.01082753286929621,
+   "risk_ci": [
+    0.0069605568423867226,
+    0.01508120633661747
+   ],
+   "risk_upper95_one_sided": 0.014307810924947262,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|crc|0.04": {
+   "referral": 0.20224284609435417,
+   "referral_ci": [
+    0.1871616393327713,
+    0.21732404828071594
+   ],
+   "risk": 0.011987625676720804,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.016241298988461494
+   ],
+   "risk_upper95_one_sided": 0.015854600816965103,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|naive|0.04": {
+   "referral": 0.20224284609435417,
+   "referral_ci": [
+    0.1871616393327713,
+    0.21732404828071594
+   ],
+   "risk": 0.011987625676720804,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.016241298988461494
+   ],
+   "risk_upper95_one_sided": 0.015854600816965103,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|ltt|0.05": {
+   "referral": 0.18445475638051045,
+   "referral_ci": [
+    0.16976024210453033,
+    0.19953596591949463
+   ],
+   "risk": 0.014307811291569992,
+   "risk_ci": [
+    0.01005413755774498,
+    0.019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.0181747879832983,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|crc|0.05": {
+   "referral": 0.16705336426914152,
+   "referral_ci": [
+    0.1527455598115921,
+    0.18136116862297058
+   ],
+   "risk": 0.016627996906419182,
+   "risk_ci": [
+    0.011987625621259212,
+    0.021655065938830376
+   ],
+   "risk_upper95_one_sided": 0.020881671458482742,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|ENT|naive|0.05": {
+   "referral": 0.16705336426914152,
+   "referral_ci": [
+    0.1527455598115921,
+    0.18136116862297058
+   ],
+   "risk": 0.016627996906419182,
+   "risk_ci": [
+    0.011987625621259212,
+    0.021655065938830376
+   ],
+   "risk_upper95_one_sided": 0.020881671458482742,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|ltt|0.08": {
+   "referral": 0.4961330239752514,
+   "referral_ci": [
+    0.4767981469631195,
+    0.5150812268257141
+   ],
+   "risk": 0.017788089713843776,
+   "risk_ci": [
+    0.01276102103292942,
+    0.02320185676217079
+   ],
+   "risk_upper95_one_sided": 0.022041764110326767,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|crc|0.08": {
+   "referral": 0.4566898685228151,
+   "referral_ci": [
+    0.4377416968345642,
+    0.4756380617618561
+   ],
+   "risk": 0.02088167053364269,
+   "risk_ci": [
+    0.015467904508113861,
+    0.026682134717702866
+   ],
+   "risk_upper95_one_sided": 0.02552204206585884,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|naive|0.08": {
+   "referral": 0.4566898685228151,
+   "referral_ci": [
+    0.4377416968345642,
+    0.4756380617618561
+   ],
+   "risk": 0.02088167053364269,
+   "risk_ci": [
+    0.015467904508113861,
+    0.026682134717702866
+   ],
+   "risk_upper95_one_sided": 0.02552204206585884,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|ltt|0.04": {
+   "referral": 0.8023975251353441,
+   "referral_ci": [
+    0.7865429520606995,
+    0.8178654313087463
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011214230209589005
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|crc|0.04": {
+   "referral": 0.7718484145398299,
+   "referral_ci": [
+    0.755597460269928,
+    0.7877030372619629
+   ],
+   "risk": 0.009280742459396751,
+   "risk_ci": [
+    0.005800464190542698,
+    0.013147718273103237
+   ],
+   "risk_upper95_one_sided": 0.01237432286143303,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|naive|0.04": {
+   "referral": 0.7718484145398299,
+   "referral_ci": [
+    0.755597460269928,
+    0.7877030372619629
+   ],
+   "risk": 0.009280742459396751,
+   "risk_ci": [
+    0.005800464190542698,
+    0.013147718273103237
+   ],
+   "risk_upper95_one_sided": 0.01237432286143303,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|ltt|0.05": {
+   "referral": 0.7463263727764888,
+   "referral_ci": [
+    0.7293117046356201,
+    0.7629543542861938
+   ],
+   "risk": 0.010054137664346482,
+   "risk_ci": [
+    0.006573859136551619,
+    0.013921113684773445
+   ],
+   "risk_upper95_one_sided": 0.013534416444599628,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|crc|0.05": {
+   "referral": 0.6929621036349575,
+   "referral_ci": [
+    0.6751739978790283,
+    0.7107502222061157
+   ],
+   "risk": 0.01082753286929621,
+   "risk_ci": [
+    0.0069605568423867226,
+    0.01508120633661747
+   ],
+   "risk_upper95_one_sided": 0.014307810924947262,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|AMB|naive|0.05": {
+   "referral": 0.6844547563805105,
+   "referral_ci": [
+    0.6666666865348816,
+    0.702629566192627
+   ],
+   "risk": 0.011214230471771076,
+   "risk_ci": [
+    0.0073472545482218266,
+    0.015467904508113861
+   ],
+   "risk_upper95_one_sided": 0.014694509096443653,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|ltt|0.08": {
+   "referral": 0.12219644238205718,
+   "referral_ci": [
+    0.109822116792202,
+    0.13457076251506805
+   ],
+   "risk": 0.02165506573859242,
+   "risk_ci": [
+    0.016241298988461494,
+    0.0274555291980505
+   ],
+   "risk_upper95_one_sided": 0.026682134717702866,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|crc|0.08": {
+   "referral": 0.10982211910286155,
+   "referral_ci": [
+    0.09783449023962021,
+    0.12219644337892532
+   ],
+   "risk": 0.02397525135344161,
+   "risk_ci": [
+    0.0181747879832983,
+    0.03016241267323494
+   ],
+   "risk_upper95_one_sided": 0.029002320021390915,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|naive|0.08": {
+   "referral": 0.10982211910286155,
+   "referral_ci": [
+    0.09783449023962021,
+    0.12219644337892532
+   ],
+   "risk": 0.02397525135344161,
+   "risk_ci": [
+    0.0181747879832983,
+    0.03016241267323494
+   ],
+   "risk_upper95_one_sided": 0.029002320021390915,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|ltt|0.04": {
+   "referral": 0.21113689095127608,
+   "referral_ci": [
+    0.19566898047924042,
+    0.22699148952960968
+   ],
+   "risk": 0.01237432327919567,
+   "risk_ci": [
+    0.008120649494230747,
+    0.017014695331454277
+   ],
+   "risk_upper95_one_sided": 0.016241298988461494,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|crc|0.04": {
+   "referral": 0.19064191802010833,
+   "referral_ci": [
+    0.1759474128484726,
+    0.20610982179641724
+   ],
+   "risk": 0.012761020881670533,
+   "risk_ci": [
+    0.008507347665727139,
+    0.01740139164030552
+   ],
+   "risk_upper95_one_sided": 0.016627997159957886,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|naive|0.04": {
+   "referral": 0.19064191802010833,
+   "referral_ci": [
+    0.1759474128484726,
+    0.20610982179641724
+   ],
+   "risk": 0.012761020881670533,
+   "risk_ci": [
+    0.008507347665727139,
+    0.01740139164030552
+   ],
+   "risk_upper95_one_sided": 0.016627997159957886,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|ltt|0.05": {
+   "referral": 0.17478731631863886,
+   "referral_ci": [
+    0.16047950088977814,
+    0.18948182463645935
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|crc|0.05": {
+   "referral": 0.16627996906419185,
+   "referral_ci": [
+    0.15234919227659705,
+    0.1805877834558487
+   ],
+   "risk": 0.013921113689095127,
+   "risk_ci": [
+    0.009667440317571163,
+    0.018561484292149544
+   ],
+   "risk_upper95_one_sided": 0.01778808981180191,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI|naive|0.05": {
+   "referral": 0.16627996906419185,
+   "referral_ci": [
+    0.15234919227659705,
+    0.1805877834558487
+   ],
+   "risk": 0.013921113689095127,
+   "risk_ci": [
+    0.009667440317571163,
+    0.018561484292149544
+   ],
+   "risk_upper95_one_sided": 0.01778808981180191,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|ltt|0.08": {
+   "referral": 0.3139984532095901,
+   "referral_ci": [
+    0.29659706354141235,
+    0.332173228263855
+   ],
+   "risk": 0.008507347254447023,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01237432286143303
+   ],
+   "risk_upper95_one_sided": 0.011600928381085396,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|crc|0.08": {
+   "referral": 0.27262180974477956,
+   "referral_ci": [
+    0.25560712814331055,
+    0.29002320766448975
+   ],
+   "risk": 0.010440835266821345,
+   "risk_ci": [
+    0.006573859136551619,
+    0.014694509096443653
+   ],
+   "risk_upper95_one_sided": 0.013921113684773445,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|naive|0.08": {
+   "referral": 0.27262180974477956,
+   "referral_ci": [
+    0.25560712814331055,
+    0.29002320766448975
+   ],
+   "risk": 0.010440835266821345,
+   "risk_ci": [
+    0.006573859136551619,
+    0.014694509096443653
+   ],
+   "risk_upper95_one_sided": 0.013921113684773445,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|ltt|0.04": {
+   "referral": 0.771461716937355,
+   "referral_ci": [
+    0.7548336982727051,
+    0.7873163223266602
+   ],
+   "risk": 0.0019334880123743233,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0038669761270284653
+   ],
+   "risk_upper95_one_sided": 0.0034802784211933613,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|crc|0.04": {
+   "referral": 0.6535189481825212,
+   "referral_ci": [
+    0.634957492351532,
+    0.671693742275238
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|naive|0.04": {
+   "referral": 0.6535189481825212,
+   "referral_ci": [
+    0.634957492351532,
+    0.671693742275238
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|ltt|0.05": {
+   "referral": 0.602861562258314,
+   "referral_ci": [
+    0.5835266709327698,
+    0.621423065662384
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|crc|0.05": {
+   "referral": 0.5367362722351121,
+   "referral_ci": [
+    0.517401397228241,
+    0.5556844472885132
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|MSL2D|naive|0.05": {
+   "referral": 0.5367362722351121,
+   "referral_ci": [
+    0.517401397228241,
+    0.5556844472885132
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|ltt|0.08": {
+   "referral": 0.18793503480278417,
+   "referral_ci": [
+    0.173240527510643,
+    0.20340293645858765
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|crc|0.08": {
+   "referral": 0.17865429234338748,
+   "referral_ci": [
+    0.16434648633003235,
+    0.19334879517555237
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|naive|0.08": {
+   "referral": 0.17865429234338748,
+   "referral_ci": [
+    0.16434648633003235,
+    0.19334879517555237
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|ltt|0.04": {
+   "referral": 0.3120649651972158,
+   "referral_ci": [
+    0.2942768633365631,
+    0.3298530578613281
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|crc|0.04": {
+   "referral": 0.28306264501160094,
+   "referral_ci": [
+    0.26604795455932617,
+    0.30046403408050537
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013534416444599628
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|naive|0.04": {
+   "referral": 0.28306264501160094,
+   "referral_ci": [
+    0.26604795455932617,
+    0.30046403408050537
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013534416444599628
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|ltt|0.05": {
+   "referral": 0.2621809744779582,
+   "referral_ci": [
+    0.24555297195911407,
+    0.2791956663131714
+   ],
+   "risk": 0.010440835266821345,
+   "risk_ci": [
+    0.0069605568423867226,
+    0.014694509096443653
+   ],
+   "risk_upper95_one_sided": 0.013921113684773445,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|crc|0.05": {
+   "referral": 0.24091260634184064,
+   "referral_ci": [
+    0.22466163672506811,
+    0.25754061341285706
+   ],
+   "risk": 0.010440835266821345,
+   "risk_ci": [
+    0.0069605568423867226,
+    0.014694509096443653
+   ],
+   "risk_upper95_one_sided": 0.013921113684773445,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|SIG4|naive|0.05": {
+   "referral": 0.24091260634184064,
+   "referral_ci": [
+    0.22466163672506811,
+    0.25754061341285706
+   ],
+   "risk": 0.010440835266821345,
+   "risk_ci": [
+    0.0069605568423867226,
+    0.014694509096443653
+   ],
+   "risk_upper95_one_sided": 0.013921113684773445,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_primary|CTRI_PUBLISHED|clopper_pearson_npv|0.1": {
+   "referral": 0.12064965197215782,
+   "referral_ci": [
+    0.10827533155679703,
+    0.13302397727966309
+   ],
+   "risk": 0.022041763341067284,
+   "risk_ci": [
+    0.016627997159957886,
+    0.02822892554104328
+   ],
+   "risk_upper95_one_sided": 0.027068832889199257,
+   "alpha": 0.1
+  },
+  "source|K_primary|CTRI_PUBLISHED|clopper_pearson_npv|0.075": {
+   "referral": 0.1724671307037896,
+   "referral_ci": [
+    0.1581593155860901,
+    0.1871616393327713
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.075
+  },
+  "source|K_primary|CTRI_PUBLISHED|clopper_pearson_npv|0.05": {
+   "referral": 0.30085073472544466,
+   "referral_ci": [
+    0.2838360369205475,
+    0.3186388313770294
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013534416444599628
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.05
+  },
+  "source|K_primary|CTRI_PUBLISHED|clopper_pearson_npv|0.04": {
+   "referral": 0.4068058778035576,
+   "referral_ci": [
+    0.3882443904876709,
+    0.4257540702819824
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0034802784211933613,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.04
+  },
+  "source|K_primary|CTRI_PUBLISHED|clopper_pearson_npv|0.03": {
+   "referral": 0.8441608662026295,
+   "referral_ci": [
+    0.8298530578613281,
+    0.8580819964408875
+   ],
+   "risk": 0.0003866976024748647,
+   "risk_ci": [
+    0.0,
+    0.0011600927682593465
+   ],
+   "risk_upper95_one_sided": 0.0011600927682593465,
+   "alpha": 0.03
+  },
+  "source|K_primary|UGATE_eqrisk_ABN95|naive|0.005247225025227043": {
+   "referral": 0.5889404485692189,
+   "referral_ci": [
+    0.5703789591789246,
+    0.6078886389732361
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.005247225025227043
+  },
+  "source|K_primary|UGATE_eqrisk_ABN95|ltt|0.005247225025227043": {
+   "referral": 0.6906419180201082,
+   "referral_ci": [
+    0.6728538274765015,
+    0.7080433368682861
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.005247225025227043
+  },
+  "source|K_primary|UGATE_eqrisk_ABN99|naive|0.0010090817356205853": {
+   "referral": 0.8337200309358082,
+   "referral_ci": [
+    0.8194122314453125,
+    0.8480278253555298
+   ],
+   "risk": 0.0007733952049497294,
+   "risk_ci": [
+    0.0,
+    0.0019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.0015467903576791286,
+   "alpha": 0.0010090817356205853
+  },
+  "source|K_primary|UGATE_eqrisk_ABN99|ltt|0.0010090817356205853": {
+   "referral": 0.9520494972931168,
+   "referral_ci": [
+    0.9435421228408813,
+    0.9597834348678589
+   ],
+   "risk": 0.0,
+   "risk_ci": [
+    0.0,
+    0.0
+   ],
+   "risk_upper95_one_sided": 0.0,
+   "alpha": 0.0010090817356205853
+  },
+  "source|K_primary|ABN95|fixed_tune|None": {
+   "referral": 0.725831399845321,
+   "referral_ci": [
+    0.7088167071342468,
+    0.743232786655426
+   ],
+   "risk": 0.0019334880123743233,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0038669761270284653
+   ],
+   "risk_upper95_one_sided": 0.0034802784211933613,
+   "alpha": null
+  },
+  "source|K_primary|ABN99|fixed_tune|None": {
+   "referral": 0.9605568445475638,
+   "referral_ci": [
+    0.9528228640556335,
+    0.9679040908813477
+   ],
+   "risk": 0.0,
+   "risk_ci": [
+    0.0,
+    0.0
+   ],
+   "risk_upper95_one_sided": 0.0,
+   "alpha": null
+  },
+  "local|K_primary|UGATE|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|UGATE|local_ltt|0.04": {
+   "referral": 0.08120649651972156,
+   "referral_ci": [
+    0.0707656592130661,
+    0.09203402698040009
+   ],
+   "risk": 0.024361948955916472,
+   "risk_ci": [
+    0.018561484292149544,
+    0.03054911084473133
+   ],
+   "risk_upper95_one_sided": 0.02977571450173855,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|UGATE|local_ltt|0.05": {
+   "referral": 0.01044083526682138,
+   "referral_ci": [
+    0.006573859136551619,
+    0.014307810924947262
+   ],
+   "risk": 0.0448569218870843,
+   "risk_ci": [
+    0.03712296858429909,
+    0.05297757312655449
+   ],
+   "risk_upper95_one_sided": 0.051817480474710464,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|ABN|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|ABN|local_ltt|0.04": {
+   "referral": 0.10170146945088943,
+   "referral_ci": [
+    0.09048724174499512,
+    0.11330239474773407
+   ],
+   "risk": 0.025135344160866203,
+   "risk_ci": [
+    0.019334880635142326,
+    0.031322505325078964
+   ],
+   "risk_upper95_one_sided": 0.03016241267323494,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|ABN|local_ltt|0.05": {
+   "referral": 0.026295436968290842,
+   "referral_ci": [
+    0.02010827511548996,
+    0.03248259797692299
+   ],
+   "risk": 0.04369682907965971,
+   "risk_ci": [
+    0.03596287593245506,
+    0.051817480474710464
+   ],
+   "risk_upper95_one_sided": 0.05065738409757614,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|MSP|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|MSP|local_ltt|0.04": {
+   "referral": 0.13921113689095133,
+   "referral_ci": [
+    0.12645012140274048,
+    0.1527455598115921
+   ],
+   "risk": 0.03441608662026296,
+   "risk_ci": [
+    0.0274555291980505,
+    0.041763342916965485
+   ],
+   "risk_upper95_one_sided": 0.04060324653983116,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|MSP|local_ltt|0.05": {
+   "referral": 0.021268368136117544,
+   "referral_ci": [
+    0.015854600816965103,
+    0.027068832889199257
+   ],
+   "risk": 0.0448569218870843,
+   "risk_ci": [
+    0.03712296858429909,
+    0.05297757312655449
+   ],
+   "risk_upper95_one_sided": 0.051817480474710464,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|ENT|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|ENT|local_ltt|0.04": {
+   "referral": 0.09358081979891719,
+   "referral_ci": [
+    0.08275328576564789,
+    0.10479505360126495
+   ],
+   "risk": 0.025908739365815933,
+   "risk_ci": [
+    0.02010827511548996,
+    0.03248259797692299
+   ],
+   "risk_upper95_one_sided": 0.031322505325078964,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|ENT|local_ltt|0.05": {
+   "referral": 0.023975251353441585,
+   "referral_ci": [
+    0.0181747879832983,
+    0.03016241267323494
+   ],
+   "risk": 0.040989945862335654,
+   "risk_ci": [
+    0.033642690628767014,
+    0.04872389882802963
+   ],
+   "risk_upper95_one_sided": 0.04756380617618561,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|AMB|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|AMB|local_ltt|0.04": {
+   "referral": 0.13921113689095133,
+   "referral_ci": [
+    0.12645012140274048,
+    0.1527455598115921
+   ],
+   "risk": 0.03905645784996133,
+   "risk_ci": [
+    0.031709201633930206,
+    0.04640371352434158
+   ],
+   "risk_upper95_one_sided": 0.0456303171813488,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|AMB|local_ltt|0.05": {
+   "referral": 0.023975251353441585,
+   "referral_ci": [
+    0.0181747879832983,
+    0.03016241267323494
+   ],
+   "risk": 0.04756380510440835,
+   "risk_ci": [
+    0.03982018642127515,
+    0.05607115104794502
+   ],
+   "risk_upper95_one_sided": 0.054524362087249756,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|CTRI|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|CTRI|local_ltt|0.04": {
+   "referral": 0.10595514307811293,
+   "referral_ci": [
+    0.09435421228408813,
+    0.11832946538925171
+   ],
+   "risk": 0.02474864655839134,
+   "risk_ci": [
+    0.018948182463645935,
+    0.030935809016227722
+   ],
+   "risk_upper95_one_sided": 0.02977571450173855,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|CTRI|local_ltt|0.05": {
+   "referral": 0.026295436968290842,
+   "referral_ci": [
+    0.02010827511548996,
+    0.03248259797692299
+   ],
+   "risk": 0.04640371229698376,
+   "risk_ci": [
+    0.03828306123614311,
+    0.054524362087249756
+   ],
+   "risk_upper95_one_sided": 0.05336426943540573,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|MSL2D|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|MSL2D|local_ltt|0.04": {
+   "referral": 0.088553750966744,
+   "referral_ci": [
+    0.07772621512413025,
+    0.09976798295974731
+   ],
+   "risk": 0.029389017788089715,
+   "risk_ci": [
+    0.02320185676217079,
+    0.0363495759665966
+   ],
+   "risk_upper95_one_sided": 0.03518948331475258,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|MSL2D|local_ltt|0.05": {
+   "referral": 0.018948182521268397,
+   "referral_ci": [
+    0.013921113684773445,
+    0.024361949414014816
+   ],
+   "risk": 0.04408352668213457,
+   "risk_ci": [
+    0.0363495759665966,
+    0.05220417678356171
+   ],
+   "risk_upper95_one_sided": 0.05104408413171768,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_primary|SIG4|local_ltt|0.08": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.048337200309358085,
+   "risk_ci": [
+    0.04021655023097992,
+    0.056844547390937805
+   ],
+   "risk_upper95_one_sided": 0.05529775843024254,
+   "alpha": 0.08,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|SIG4|local_ltt|0.04": {
+   "referral": 0.07811291569992262,
+   "referral_ci": [
+    0.06805878132581711,
+    0.08855374902486801
+   ],
+   "risk": 0.028615622583139984,
+   "risk_ci": [
+    0.02242846041917801,
+    0.03518948331475258
+   ],
+   "risk_upper95_one_sided": 0.034029390662908554,
+   "alpha": 0.04,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_primary|SIG4|local_ltt|0.05": {
+   "referral": 0.022428460943542117,
+   "referral_ci": [
+    0.017014695331454277,
+    0.02822892554104328
+   ],
+   "risk": 0.04215003866976025,
+   "risk_ci": [
+    0.03480278328061104,
+    0.0502706877887249
+   ],
+   "risk_upper95_one_sided": 0.04872389882802963,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|ltt|0.06": {
+   "referral": 0.09744779582366592,
+   "referral_ci": [
+    0.08584687113761902,
+    0.10904872417449951
+   ],
+   "risk": 0.014307811291569992,
+   "risk_ci": [
+    0.01005413755774498,
+    0.019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.01819404773414135,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|crc|0.06": {
+   "referral": 0.09048723897911837,
+   "referral_ci": [
+    0.07927300781011581,
+    0.10170146822929382
+   ],
+   "risk": 0.015081206496519721,
+   "risk_ci": [
+    0.010440835729241371,
+    0.02010827511548996
+   ],
+   "risk_upper95_one_sided": 0.019334880635142326,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|naive|0.06": {
+   "referral": 0.09048723897911837,
+   "referral_ci": [
+    0.07927300781011581,
+    0.10170146822929382
+   ],
+   "risk": 0.015081206496519721,
+   "risk_ci": [
+    0.010440835729241371,
+    0.02010827511548996
+   ],
+   "risk_upper95_one_sided": 0.019334880635142326,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|ltt|0.03": {
+   "referral": 0.21191028615622587,
+   "referral_ci": [
+    0.1964423805475235,
+    0.22776488959789276
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013921113684773445
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|crc|0.03": {
+   "referral": 0.18020108275328695,
+   "referral_ci": [
+    0.16550657153129578,
+    0.19490526281297194
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013921113684773445
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|naive|0.03": {
+   "referral": 0.18020108275328695,
+   "referral_ci": [
+    0.16550657153129578,
+    0.19490526281297194
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013921113684773445
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|ltt|0.05": {
+   "referral": 0.13495746326372782,
+   "referral_ci": [
+    0.12180974334478378,
+    0.1481051743030548
+   ],
+   "risk": 0.011987625676720804,
+   "risk_ci": [
+    0.008120649494230747,
+    0.016627997159957886
+   ],
+   "risk_upper95_one_sided": 0.015854600816965103,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|crc|0.05": {
+   "referral": 0.11639597834493431,
+   "referral_ci": [
+    0.10402165353298187,
+    0.12877030670642853
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.009280742146074772,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|UGATE|naive|0.05": {
+   "referral": 0.11368909512761016,
+   "referral_ci": [
+    0.10170146822929382,
+    0.12606342136859894
+   ],
+   "risk": 0.013534416086620264,
+   "risk_ci": [
+    0.009280742146074772,
+    0.0181747879832983
+   ],
+   "risk_upper95_one_sided": 0.01740139164030552,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|ltt|0.06": {
+   "referral": 0.10170146945088943,
+   "referral_ci": [
+    0.09048724174499512,
+    0.11330239474773407
+   ],
+   "risk": 0.015467904098994586,
+   "risk_ci": [
+    0.010827532969415188,
+    0.02049497328698635
+   ],
+   "risk_upper95_one_sided": 0.01972157694399357,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|crc|0.06": {
+   "referral": 0.088553750966744,
+   "referral_ci": [
+    0.07772621512413025,
+    0.09976798295974731
+   ],
+   "risk": 0.016627996906419182,
+   "risk_ci": [
+    0.011987625621259212,
+    0.021655065938830376
+   ],
+   "risk_upper95_one_sided": 0.020881671458482742,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|naive|0.06": {
+   "referral": 0.08507347254447017,
+   "referral_ci": [
+    0.07463263720273972,
+    0.0959010049700737
+   ],
+   "risk": 0.016627996906419182,
+   "risk_ci": [
+    0.011987625621259212,
+    0.021655065938830376
+   ],
+   "risk_upper95_one_sided": 0.020881671458482742,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|ltt|0.03": {
+   "referral": 0.23240525908739362,
+   "referral_ci": [
+    0.21655066311359406,
+    0.2486465573310852
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011214230209589005
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|crc|0.03": {
+   "referral": 0.1956689868522815,
+   "referral_ci": [
+    0.1805877834558487,
+    0.21075019240379333
+   ],
+   "risk": 0.008120649651972157,
+   "risk_ci": [
+    0.00502706877887249,
+    0.011987625621259212
+   ],
+   "risk_upper95_one_sided": 0.011214230209589005,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|naive|0.03": {
+   "referral": 0.1956689868522815,
+   "referral_ci": [
+    0.1805877834558487,
+    0.21075019240379333
+   ],
+   "risk": 0.008120649651972157,
+   "risk_ci": [
+    0.00502706877887249,
+    0.011987625621259212
+   ],
+   "risk_upper95_one_sided": 0.011214230209589005,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|ltt|0.05": {
+   "referral": 0.1264501160092807,
+   "referral_ci": [
+    0.11368909478187561,
+    0.13921113312244415
+   ],
+   "risk": 0.011214230471771076,
+   "risk_ci": [
+    0.0073472545482218266,
+    0.015467904508113861
+   ],
+   "risk_upper95_one_sided": 0.014694509096443653,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|crc|0.05": {
+   "referral": 0.10866202629543698,
+   "referral_ci": [
+    0.09706109762191772,
+    0.12064965069293976
+   ],
+   "risk": 0.013921113689095127,
+   "risk_ci": [
+    0.009667440317571163,
+    0.018561484292149544
+   ],
+   "risk_upper95_one_sided": 0.01778808981180191,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ABN|naive|0.05": {
+   "referral": 0.10866202629543698,
+   "referral_ci": [
+    0.09706109762191772,
+    0.12064965069293976
+   ],
+   "risk": 0.013921113689095127,
+   "risk_ci": [
+    0.009667440317571163,
+    0.018561484292149544
+   ],
+   "risk_upper95_one_sided": 0.01778808981180191,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|ltt|0.06": {
+   "referral": 0.21384377416860012,
+   "referral_ci": [
+    0.19837586581707,
+    0.22931167483329773
+   ],
+   "risk": 0.01740139211136891,
+   "risk_ci": [
+    0.01276102103292942,
+    0.02242846041917801
+   ],
+   "risk_upper95_one_sided": 0.021655065938830376,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|crc|0.06": {
+   "referral": 0.1778808971384377,
+   "referral_ci": [
+    0.16357308626174927,
+    0.19257541000843048
+   ],
+   "risk": 0.021268368136117557,
+   "risk_ci": [
+    0.015854600816965103,
+    0.027068832889199257
+   ],
+   "risk_upper95_one_sided": 0.025908740237355232,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|naive|0.06": {
+   "referral": 0.1778808971384377,
+   "referral_ci": [
+    0.16357308626174927,
+    0.19257541000843048
+   ],
+   "risk": 0.021268368136117557,
+   "risk_ci": [
+    0.015854600816965103,
+    0.027068832889199257
+   ],
+   "risk_upper95_one_sided": 0.025908740237355232,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|ltt|0.03": {
+   "referral": 0.38515081206496515,
+   "referral_ci": [
+    0.3669760227203369,
+    0.4040989875793457
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|crc|0.03": {
+   "referral": 0.35653518948182517,
+   "referral_ci": [
+    0.33836039900779724,
+    0.3750966787338257
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013534416444599628
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|naive|0.03": {
+   "referral": 0.35653518948182517,
+   "referral_ci": [
+    0.33836039900779724,
+    0.3750966787338257
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013534416444599628
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|ltt|0.05": {
+   "referral": 0.25947409126063414,
+   "referral_ci": [
+    0.24284610152244568,
+    0.2761117629706858
+   ],
+   "risk": 0.014694508894044857,
+   "risk_ci": [
+    0.010440835729241371,
+    0.019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.018561484292149544,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|crc|0.05": {
+   "referral": 0.22969837587006958,
+   "referral_ci": [
+    0.21384377777576447,
+    0.24593967199325562
+   ],
+   "risk": 0.016241299303944315,
+   "risk_ci": [
+    0.011600928381085396,
+    0.021268367767333984
+   ],
+   "risk_upper95_one_sided": 0.02049497328698635,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSP|naive|0.05": {
+   "referral": 0.22969837587006958,
+   "referral_ci": [
+    0.21384377777576447,
+    0.24593967199325562
+   ],
+   "risk": 0.016241299303944315,
+   "risk_ci": [
+    0.011600928381085396,
+    0.021268367767333984
+   ],
+   "risk_upper95_one_sided": 0.02049497328698635,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|ltt|0.06": {
+   "referral": 0.10518174787316315,
+   "referral_ci": [
+    0.09358081966638565,
+    0.11716937273740768
+   ],
+   "risk": 0.014694508894044857,
+   "risk_ci": [
+    0.010440835729241371,
+    0.01972157694399357
+   ],
+   "risk_upper95_one_sided": 0.018948182463645935,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|crc|0.06": {
+   "referral": 0.09512761020881666,
+   "referral_ci": [
+    0.08430007845163345,
+    0.10634183883666992
+   ],
+   "risk": 0.01585460170146945,
+   "risk_ci": [
+    0.011214230209589005,
+    0.020881671458482742
+   ],
+   "risk_upper95_one_sided": 0.02010827511548996,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|naive|0.06": {
+   "referral": 0.09512761020881666,
+   "referral_ci": [
+    0.08430007845163345,
+    0.10634183883666992
+   ],
+   "risk": 0.01585460170146945,
+   "risk_ci": [
+    0.011214230209589005,
+    0.020881671458482742
+   ],
+   "risk_upper95_one_sided": 0.02010827511548996,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|ltt|0.03": {
+   "referral": 0.24555297757153904,
+   "referral_ci": [
+    0.22931167483329773,
+    0.2617942690849304
+   ],
+   "risk": 0.007347254447022429,
+   "risk_ci": [
+    0.004253673832863569,
+    0.010827532969415188
+   ],
+   "risk_upper95_one_sided": 0.01005413755774498,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|crc|0.03": {
+   "referral": 0.2061098221191029,
+   "referral_ci": [
+    0.19102860987186432,
+    0.2215777188539505
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011214230209589005
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|naive|0.03": {
+   "referral": 0.2061098221191029,
+   "referral_ci": [
+    0.19102860987186432,
+    0.2215777188539505
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011214230209589005
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|ltt|0.05": {
+   "referral": 0.1357308584686775,
+   "referral_ci": [
+    0.12296983599662781,
+    0.1488785743713379
+   ],
+   "risk": 0.01160092807424594,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.016241298988461494
+   ],
+   "risk_upper95_one_sided": 0.015467904508113861,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|crc|0.05": {
+   "referral": 0.11523588553750963,
+   "referral_ci": [
+    0.10324826091527939,
+    0.1276102066040039
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|ENT|naive|0.05": {
+   "referral": 0.11291569992266048,
+   "referral_ci": [
+    0.10092807561159134,
+    0.12490332871675491
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|ltt|0.06": {
+   "referral": 0.5030935808197989,
+   "referral_ci": [
+    0.48375868797302246,
+    0.5220417380332947
+   ],
+   "risk": 0.01585460170146945,
+   "risk_ci": [
+    0.011214230209589005,
+    0.020881671458482742
+   ],
+   "risk_upper95_one_sided": 0.02010827511548996,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|crc|0.06": {
+   "referral": 0.4566898685228151,
+   "referral_ci": [
+    0.4377416968345642,
+    0.4756380617618561
+   ],
+   "risk": 0.017788089713843776,
+   "risk_ci": [
+    0.01276102103292942,
+    0.02320185676217079
+   ],
+   "risk_upper95_one_sided": 0.022041764110326767,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|naive|0.06": {
+   "referral": 0.4566898685228151,
+   "referral_ci": [
+    0.4377416968345642,
+    0.4756380617618561
+   ],
+   "risk": 0.017788089713843776,
+   "risk_ci": [
+    0.01276102103292942,
+    0.02320185676217079
+   ],
+   "risk_upper95_one_sided": 0.022041764110326767,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|ltt|0.03": {
+   "referral": 0.8333333333333334,
+   "referral_ci": [
+    0.818638801574707,
+    0.8476411700248718
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|crc|0.03": {
+   "referral": 0.794276875483372,
+   "referral_ci": [
+    0.7784222960472107,
+    0.8101314902305603
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011214230209589005
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|naive|0.03": {
+   "referral": 0.794276875483372,
+   "referral_ci": [
+    0.7784222960472107,
+    0.8101314902305603
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011214230209589005
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|ltt|0.05": {
+   "referral": 0.6063418406805878,
+   "referral_ci": [
+    0.5877803564071655,
+    0.625290036201477
+   ],
+   "risk": 0.01160092807424594,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.015854600816965103
+   ],
+   "risk_upper95_one_sided": 0.01508120633661747,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|crc|0.05": {
+   "referral": 0.5436968290796598,
+   "referral_ci": [
+    0.5243619680404663,
+    0.5626450181007385
+   ],
+   "risk": 0.015081206496519721,
+   "risk_ci": [
+    0.010440835729241371,
+    0.02010827511548996
+   ],
+   "risk_upper95_one_sided": 0.018948182463645935,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|AMB|naive|0.05": {
+   "referral": 0.5367362722351121,
+   "referral_ci": [
+    0.5177881121635437,
+    0.5556844472885132
+   ],
+   "risk": 0.015467904098994586,
+   "risk_ci": [
+    0.010827532969415188,
+    0.02049497328698635
+   ],
+   "risk_upper95_one_sided": 0.01972157694399357,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|ltt|0.06": {
+   "referral": 0.09435421500386698,
+   "referral_ci": [
+    0.08313998579978943,
+    0.10595514625310898
+   ],
+   "risk": 0.013921113689095127,
+   "risk_ci": [
+    0.009667440317571163,
+    0.018948182463645935
+   ],
+   "risk_upper95_one_sided": 0.01778808981180191,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|crc|0.06": {
+   "referral": 0.07540603248259858,
+   "referral_ci": [
+    0.06535189598798752,
+    0.08584687113761902
+   ],
+   "risk": 0.017014694508894045,
+   "risk_ci": [
+    0.01237432286143303,
+    0.02242846041917801
+   ],
+   "risk_upper95_one_sided": 0.021268367767333984,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|naive|0.06": {
+   "referral": 0.07540603248259858,
+   "referral_ci": [
+    0.06535189598798752,
+    0.08584687113761902
+   ],
+   "risk": 0.017014694508894045,
+   "risk_ci": [
+    0.01237432286143303,
+    0.02242846041917801
+   ],
+   "risk_upper95_one_sided": 0.021268367767333984,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|ltt|0.03": {
+   "referral": 0.2246713070378964,
+   "referral_ci": [
+    0.20881670713424683,
+    0.24052590131759644
+   ],
+   "risk": 0.008507347254447023,
+   "risk_ci": [
+    0.00502706877887249,
+    0.01237432286143303
+   ],
+   "risk_upper95_one_sided": 0.011600928381085396,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|crc|0.03": {
+   "referral": 0.19721577726218098,
+   "referral_ci": [
+    0.18174786865711212,
+    0.2122969776391983
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013921113684773445
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|naive|0.03": {
+   "referral": 0.19721577726218098,
+   "referral_ci": [
+    0.18174786865711212,
+    0.2122969776391983
+   ],
+   "risk": 0.009667440061871617,
+   "risk_ci": [
+    0.006187161430716515,
+    0.013921113684773445
+   ],
+   "risk_upper95_one_sided": 0.013147718273103237,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|ltt|0.05": {
+   "referral": 0.11562258313998452,
+   "referral_ci": [
+    0.1036252934485674,
+    0.12799690663814545
+   ],
+   "risk": 0.013147718484145398,
+   "risk_ci": [
+    0.008894044905900955,
+    0.01778808981180191
+   ],
+   "risk_upper95_one_sided": 0.017014695331454277,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|crc|0.05": {
+   "referral": 0.10170146945088943,
+   "referral_ci": [
+    0.09010054171085358,
+    0.11368909478187561
+   ],
+   "risk": 0.013534416086620264,
+   "risk_ci": [
+    0.009280742146074772,
+    0.0181747879832983
+   ],
+   "risk_upper95_one_sided": 0.01740139164030552,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI|naive|0.05": {
+   "referral": 0.10170146945088943,
+   "referral_ci": [
+    0.09010054171085358,
+    0.11368909478187561
+   ],
+   "risk": 0.013534416086620264,
+   "risk_ci": [
+    0.009280742146074772,
+    0.0181747879832983
+   ],
+   "risk_upper95_one_sided": 0.01740139164030552,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|ltt|0.06": {
+   "referral": 0.2807424593967517,
+   "referral_ci": [
+    0.2637180872261524,
+    0.2977571487426758
+   ],
+   "risk": 0.007347254447022429,
+   "risk_ci": [
+    0.004253673832863569,
+    0.010827532969415188
+   ],
+   "risk_upper95_one_sided": 0.010440835729241371,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|crc|0.06": {
+   "referral": 0.24361948955916468,
+   "referral_ci": [
+    0.22737818956375122,
+    0.26024749875068665
+   ],
+   "risk": 0.008120649651972157,
+   "risk_ci": [
+    0.00502706877887249,
+    0.011987625621259212
+   ],
+   "risk_upper95_one_sided": 0.011214230209589005,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|naive|0.06": {
+   "referral": 0.24361948955916468,
+   "referral_ci": [
+    0.22737818956375122,
+    0.26024749875068665
+   ],
+   "risk": 0.008120649651972157,
+   "risk_ci": [
+    0.00502706877887249,
+    0.011987625621259212
+   ],
+   "risk_upper95_one_sided": 0.011214230209589005,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|ltt|0.03": {
+   "referral": 0.6786542923433875,
+   "referral_ci": [
+    0.6604794859886169,
+    0.6964423656463623
+   ],
+   "risk": 0.0030935808197989174,
+   "risk_ci": [
+    0.0011600927682593465,
+    0.005413766484707594
+   ],
+   "risk_upper95_one_sided": 0.00502706877887249,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|crc|0.03": {
+   "referral": 0.5893271461716938,
+   "referral_ci": [
+    0.5703789591789246,
+    0.6082753539085388
+   ],
+   "risk": 0.0038669760247486465,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006573859136551619
+   ],
+   "risk_upper95_one_sided": 0.005800464190542698,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|naive|0.03": {
+   "referral": 0.5696055684454757,
+   "referral_ci": [
+    0.5506573915481567,
+    0.588940441608429
+   ],
+   "risk": 0.0038669760247486465,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006573859136551619
+   ],
+   "risk_upper95_one_sided": 0.005800464190542698,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|ltt|0.05": {
+   "referral": 0.36736272235112144,
+   "referral_ci": [
+    0.34957462549209595,
+    0.38592422008514404
+   ],
+   "risk": 0.005413766434648105,
+   "risk_ci": [
+    0.002706883242353797,
+    0.008507347665727139
+   ],
+   "risk_upper95_one_sided": 0.008120649494230747,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|crc|0.05": {
+   "referral": 0.31090487238979114,
+   "referral_ci": [
+    0.2931167781352997,
+    0.3286929726600647
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|MSL2D|naive|0.05": {
+   "referral": 0.31090487238979114,
+   "referral_ci": [
+    0.2931167781352997,
+    0.3286929726600647
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|ltt|0.06": {
+   "referral": 0.14578499613302398,
+   "referral_ci": [
+    0.13263727724552155,
+    0.1593194156885147
+   ],
+   "risk": 0.01160092807424594,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.016241298988461494
+   ],
+   "risk_upper95_one_sided": 0.01508120633661747,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|crc|0.06": {
+   "referral": 0.131477184841454,
+   "referral_ci": [
+    0.11871616542339325,
+    0.14462490379810333
+   ],
+   "risk": 0.01160092807424594,
+   "risk_ci": [
+    0.0077339522540569305,
+    0.016241298988461494
+   ],
+   "risk_upper95_one_sided": 0.01508120633661747,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|naive|0.06": {
+   "referral": 0.12954369682907962,
+   "referral_ci": [
+    0.11715970523655415,
+    0.14269141852855682
+   ],
+   "risk": 0.01237432327919567,
+   "risk_ci": [
+    0.008507347665727139,
+    0.017014695331454277
+   ],
+   "risk_upper95_one_sided": 0.016241298988461494,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|ltt|0.03": {
+   "referral": 0.262954369682908,
+   "referral_ci": [
+    0.24632637202739716,
+    0.2803557515144348
+   ],
+   "risk": 0.007347254447022429,
+   "risk_ci": [
+    0.004253673832863569,
+    0.010827532969415188
+   ],
+   "risk_upper95_one_sided": 0.010440835729241371,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|crc|0.03": {
+   "referral": 0.2335653518948183,
+   "referral_ci": [
+    0.21771074831485748,
+    0.24980665743350983
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011600928381085396
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|naive|0.03": {
+   "referral": 0.2335653518948183,
+   "referral_ci": [
+    0.21771074831485748,
+    0.24980665743350983
+   ],
+   "risk": 0.007733952049497293,
+   "risk_ci": [
+    0.004640371073037386,
+    0.011600928381085396
+   ],
+   "risk_upper95_one_sided": 0.010827532969415188,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|ltt|0.05": {
+   "referral": 0.1821345707656613,
+   "referral_ci": [
+    0.16744005680084229,
+    0.19682908058166504
+   ],
+   "risk": 0.010440835266821345,
+   "risk_ci": [
+    0.006573859136551619,
+    0.014694509096443653
+   ],
+   "risk_upper95_one_sided": 0.013921113684773445,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|crc|0.05": {
+   "referral": 0.16202629543696834,
+   "referral_ci": [
+    0.1481051743030548,
+    0.1759474128484726
+   ],
+   "risk": 0.011214230471771076,
+   "risk_ci": [
+    0.0073472545482218266,
+    0.015467904508113861
+   ],
+   "risk_upper95_one_sided": 0.014694509096443653,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|SIG4|naive|0.05": {
+   "referral": 0.16202629543696834,
+   "referral_ci": [
+    0.1481051743030548,
+    0.1759474128484726
+   ],
+   "risk": 0.011214230471771076,
+   "risk_ci": [
+    0.0073472545482218266,
+    0.015467904508113861
+   ],
+   "risk_upper95_one_sided": 0.014694509096443653,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_earlier4|CTRI_PUBLISHED|clopper_pearson_npv|0.1": {
+   "referral": 0.03132250580046403,
+   "referral_ci": [
+    0.02474864572286606,
+    0.03828306123614311
+   ],
+   "risk": 0.02474864655839134,
+   "risk_ci": [
+    0.018948182463645935,
+    0.030935809016227722
+   ],
+   "risk_upper95_one_sided": 0.02977571450173855,
+   "alpha": 0.1
+  },
+  "source|K_earlier4|CTRI_PUBLISHED|clopper_pearson_npv|0.075": {
+   "referral": 0.09242072699149262,
+   "referral_ci": [
+    0.08120649307966232,
+    0.10363496094942093
+   ],
+   "risk": 0.013921113689095127,
+   "risk_ci": [
+    0.009667440317571163,
+    0.018948182463645935
+   ],
+   "risk_upper95_one_sided": 0.01778808981180191,
+   "alpha": 0.075
+  },
+  "source|K_earlier4|CTRI_PUBLISHED|clopper_pearson_npv|0.05": {
+   "referral": 0.2146171693735499,
+   "referral_ci": [
+    0.1991492658853531,
+    0.2300850749015808
+   ],
+   "risk": 0.008507347254447023,
+   "risk_ci": [
+    0.00502706877887249,
+    0.01237432286143303
+   ],
+   "risk_upper95_one_sided": 0.011600928381085396,
+   "alpha": 0.05
+  },
+  "source|K_earlier4|CTRI_PUBLISHED|clopper_pearson_npv|0.04": {
+   "referral": 0.2610208816705336,
+   "referral_ci": [
+    0.24439288675785065,
+    0.27803558111190796
+   ],
+   "risk": 0.008120649651972157,
+   "risk_ci": [
+    0.00502706877887249,
+    0.011987625621259212
+   ],
+   "risk_upper95_one_sided": 0.011214230209589005,
+   "alpha": 0.04
+  },
+  "source|K_earlier4|CTRI_PUBLISHED|clopper_pearson_npv|0.03": {
+   "referral": 0.5243619489559165,
+   "referral_ci": [
+    0.5054137706756592,
+    0.5436968207359314
+   ],
+   "risk": 0.004640371229698376,
+   "risk_ci": [
+    0.002320185536518693,
+    0.0073472545482218266
+   ],
+   "risk_upper95_one_sided": 0.0069605568423867226,
+   "alpha": 0.03
+  },
+  "local|K_earlier4|UGATE|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|UGATE|local_ltt|0.03": {
+   "referral": 0.015854601701469462,
+   "referral_ci": [
+    0.011214230209589005,
+    0.020881671458482742
+   ],
+   "risk": 0.02977571539056458,
+   "risk_ci": [
+    0.023588553071022034,
+    0.0363495759665966
+   ],
+   "risk_upper95_one_sided": 0.03557617962360382,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|UGATE|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|ABN|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|ABN|local_ltt|0.03": {
+   "referral": 0.02784222737819031,
+   "referral_ci": [
+    0.021655065938830376,
+    0.034029390662908554
+   ],
+   "risk": 0.028615622583139984,
+   "risk_ci": [
+    0.02242846041917801,
+    0.03518948331475258
+   ],
+   "risk_upper95_one_sided": 0.034029390662908554,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|ABN|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|MSP|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|MSP|local_ltt|0.03": {
+   "referral": 0.021268368136117544,
+   "referral_ci": [
+    0.015854600816965103,
+    0.027068832889199257
+   ],
+   "risk": 0.030162412993039442,
+   "risk_ci": [
+    0.023588553071022034,
+    0.036736272275447845
+   ],
+   "risk_upper95_one_sided": 0.03596287593245506,
+   "alpha": 0.03,
+   "meets_alpha": false,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|MSP|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|ENT|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|ENT|local_ltt|0.03": {
+   "referral": 0.023975251353441585,
+   "referral_ci": [
+    0.0181747879832983,
+    0.03016241267323494
+   ],
+   "risk": 0.025908739365815933,
+   "risk_ci": [
+    0.02010827511548996,
+    0.03209590166807175
+   ],
+   "risk_upper95_one_sided": 0.031322505325078964,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|ENT|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|AMB|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|AMB|local_ltt|0.03": {
+   "referral": 0.03828306264501158,
+   "referral_ci": [
+    0.030935809016227722,
+    0.0456303171813488
+   ],
+   "risk": 0.03209590100541377,
+   "risk_ci": [
+    0.02552204206585884,
+    0.039056457579135895
+   ],
+   "risk_upper95_one_sided": 0.03789636492729187,
+   "alpha": 0.03,
+   "meets_alpha": false,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|AMB|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|CTRI|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|CTRI|local_ltt|0.03": {
+   "referral": 0.02784222737819031,
+   "referral_ci": [
+    0.021655065938830376,
+    0.034416086971759796
+   ],
+   "risk": 0.026295436968290797,
+   "risk_ci": [
+    0.02049497328698635,
+    0.03248259797692299
+   ],
+   "risk_upper95_one_sided": 0.031709201633930206,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|CTRI|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|MSL2D|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|MSL2D|local_ltt|0.03": {
+   "referral": 0.02436194895591648,
+   "referral_ci": [
+    0.018561484292149544,
+    0.03054911084473133
+   ],
+   "risk": 0.027068832173240527,
+   "risk_ci": [
+    0.020881671458482742,
+    0.033642690628767014
+   ],
+   "risk_upper95_one_sided": 0.03248259797692299,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|MSL2D|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|SIG4|local_ltt|0.06": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.06,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_earlier4|SIG4|local_ltt|0.03": {
+   "referral": 0.02010827532869297,
+   "referral_ci": [
+    0.014694509096443653,
+    0.025908740237355232
+   ],
+   "risk": 0.02822892498066512,
+   "risk_ci": [
+    0.022041764110326767,
+    0.03480278328061104
+   ],
+   "risk_upper95_one_sided": 0.033642690628767014,
+   "alpha": 0.03,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_earlier4|SIG4|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.0328692962103635,
+   "risk_ci": [
+    0.026295436546206474,
+    0.03982985392212868
+   ],
+   "risk_upper95_one_sided": 0.03866976127028465,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|UGATE|ltt|0.007": {
+   "referral": 0.05259087393658157,
+   "referral_ci": [
+    0.044083528220653534,
+    0.06109822168946266
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|UGATE|crc|0.007": {
+   "referral": 0.03866976024748647,
+   "referral_ci": [
+    0.031322505325078964,
+    0.04601701349020004
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|UGATE|naive|0.007": {
+   "referral": 0.03866976024748647,
+   "referral_ci": [
+    0.031322505325078964,
+    0.04601701349020004
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|UGATE|ltt|0.004": {
+   "referral": 0.12993039443155452,
+   "referral_ci": [
+    0.11678267270326614,
+    0.14307811856269836
+   ],
+   "risk": 0.0038669760247486465,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006573859136551619
+   ],
+   "risk_upper95_one_sided": 0.006187161430716515,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|UGATE|crc|0.004": {
+   "referral": 0.09783449342614081,
+   "referral_ci": [
+    0.0866202637553215,
+    0.10943542420864105
+   ],
+   "risk": 0.0038669760247486465,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006573859136551619
+   ],
+   "risk_upper95_one_sided": 0.006187161430716515,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|UGATE|naive|0.004": {
+   "referral": 0.09319412219644241,
+   "referral_ci": [
+    0.08236658573150635,
+    0.10479505360126495
+   ],
+   "risk": 0.0038669760247486465,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006573859136551619
+   ],
+   "risk_upper95_one_sided": 0.006187161430716515,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|UGATE|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|UGATE|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|UGATE|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|ltt|0.007": {
+   "referral": 0.10363495746326368,
+   "referral_ci": [
+    0.09203402698040009,
+    0.11562258005142212
+   ],
+   "risk": 0.004640371229698376,
+   "risk_ci": [
+    0.002320185536518693,
+    0.0073472545482218266
+   ],
+   "risk_upper95_one_sided": 0.0069605568423867226,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|crc|0.007": {
+   "referral": 0.08081979891724667,
+   "referral_ci": [
+    0.07037896662950516,
+    0.0912606343626976
+   ],
+   "risk": 0.004640371229698376,
+   "risk_ci": [
+    0.002320185536518693,
+    0.0073472545482218266
+   ],
+   "risk_upper95_one_sided": 0.0069605568423867226,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|naive|0.007": {
+   "referral": 0.07695282289249805,
+   "referral_ci": [
+    0.06689868867397308,
+    0.08700696378946304
+   ],
+   "risk": 0.004640371229698376,
+   "risk_ci": [
+    0.002320185536518693,
+    0.0073472545482218266
+   ],
+   "risk_upper95_one_sided": 0.0069605568423867226,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|ltt|0.004": {
+   "referral": 0.2424593967517401,
+   "referral_ci": [
+    0.22660478949546814,
+    0.25908738374710083
+   ],
+   "risk": 0.001160092807424594,
+   "risk_ci": [
+    0.0,
+    0.002706883242353797
+   ],
+   "risk_upper95_one_sided": 0.002320185536518693,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|crc|0.004": {
+   "referral": 0.13379737045630313,
+   "referral_ci": [
+    0.1210363507270813,
+    0.14694508910179138
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|naive|0.004": {
+   "referral": 0.1264501160092807,
+   "referral_ci": [
+    0.11368909478187561,
+    0.13921113312244415
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|ABN|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ABN|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSP|ltt|0.007": {
+   "referral": 0.21384377416860012,
+   "referral_ci": [
+    0.19837586581707,
+    0.22931167483329773
+   ],
+   "risk": 0.004253673627223511,
+   "risk_ci": [
+    0.0019334880635142326,
+    0.0069605568423867226
+   ],
+   "risk_upper95_one_sided": 0.006573859136551619,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSP|crc|0.007": {
+   "referral": 0.1307037896365043,
+   "referral_ci": [
+    0.11794276535511017,
+    0.14385150372982025
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|MSP|naive|0.007": {
+   "referral": 0.12838360402165505,
+   "referral_ci": [
+    0.11562258005142212,
+    0.1415313184261322
+   ],
+   "risk": 0.006573859242072699,
+   "risk_ci": [
+    0.0038669761270284653,
+    0.01005413755774498
+   ],
+   "risk_upper95_one_sided": 0.009280742146074772,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|MSP|ltt|0.004": {
+   "referral": 0.34725444702242847,
+   "referral_ci": [
+    0.32907965779304504,
+    0.3650425374507904
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSP|crc|0.004": {
+   "referral": 0.24593967517401394,
+   "referral_ci": [
+    0.2300754074007273,
+    0.2625676691532135
+   ],
+   "risk": 0.0038669760247486465,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006573859136551619
+   ],
+   "risk_upper95_one_sided": 0.005800464190542698,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|MSP|naive|0.004": {
+   "referral": 0.23781902552204182,
+   "referral_ci": [
+    0.22196441888809204,
+    0.2540603280067444
+   ],
+   "risk": 0.004253673627223511,
+   "risk_ci": [
+    0.0019334880635142326,
+    0.0069605568423867226
+   ],
+   "risk_upper95_one_sided": 0.006573859136551619,
+   "alpha": 0.004,
+   "meets_alpha": false,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|MSP|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSP|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSP|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|ltt|0.007": {
+   "referral": 0.09512761020881666,
+   "referral_ci": [
+    0.08430007845163345,
+    0.10634183883666992
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|crc|0.007": {
+   "referral": 0.06264501160092806,
+   "referral_ci": [
+    0.05336426943540573,
+    0.07192575186491013
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006187161430716515
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|naive|0.007": {
+   "referral": 0.06264501160092806,
+   "referral_ci": [
+    0.05336426943540573,
+    0.07192575186491013
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.006187161430716515
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|ltt|0.004": {
+   "referral": 0.19721577726218098,
+   "referral_ci": [
+    0.1825212687253952,
+    0.2122969776391983
+   ],
+   "risk": 0.0015467904098994587,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0030935807153582573
+   ],
+   "risk_upper95_one_sided": 0.0030935807153582573,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|crc|0.004": {
+   "referral": 0.12915699922660484,
+   "referral_ci": [
+    0.11678267270326614,
+    0.14191801846027374
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|ENT|naive|0.004": {
+   "referral": 0.12915699922660484,
+   "referral_ci": [
+    0.11678267270326614,
+    0.14191801846027374
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|ENT|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|ENT|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|ltt|0.007": {
+   "referral": 0.703016241299304,
+   "referral_ci": [
+    0.685228168964386,
+    0.7204176187515259
+   ],
+   "risk": 0.0030935808197989174,
+   "risk_ci": [
+    0.0011600927682593465,
+    0.005413766484707594
+   ],
+   "risk_upper95_one_sided": 0.00502706877887249,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|crc|0.007": {
+   "referral": 0.5030935808197989,
+   "referral_ci": [
+    0.48375868797302246,
+    0.5220417380332947
+   ],
+   "risk": 0.004253673627223511,
+   "risk_ci": [
+    0.0019334880635142326,
+    0.0069605568423867226
+   ],
+   "risk_upper95_one_sided": 0.006573859136551619,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|naive|0.007": {
+   "referral": 0.48762567672080437,
+   "referral_ci": [
+    0.4682908058166504,
+    0.5065738558769226
+   ],
+   "risk": 0.004253673627223511,
+   "risk_ci": [
+    0.0019334880635142326,
+    0.0069605568423867226
+   ],
+   "risk_upper95_one_sided": 0.006573859136551619,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|ltt|0.004": {
+   "referral": 0.894431554524362,
+   "referral_ci": [
+    0.882443904876709,
+    0.9060325026512146
+   ],
+   "risk": 0.001160092807424594,
+   "risk_ci": [
+    0.0,
+    0.002706883242353797
+   ],
+   "risk_upper95_one_sided": 0.002320185536518693,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|crc|0.004": {
+   "referral": 0.8023975251353441,
+   "referral_ci": [
+    0.7865429520606995,
+    0.8178654313087463
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|AMB|naive|0.004": {
+   "referral": 0.794276875483372,
+   "referral_ci": [
+    0.7784222960472107,
+    0.8101314902305603
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|AMB|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|AMB|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|CTRI|ltt|0.007": {
+   "referral": 0.0703789636504254,
+   "referral_ci": [
+    0.06109822168946266,
+    0.08043310046195984
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|CTRI|crc|0.007": {
+   "referral": 0.03209590100541382,
+   "referral_ci": [
+    0.02552204206585884,
+    0.039056457579135895
+   ],
+   "risk": 0.005413766434648105,
+   "risk_ci": [
+    0.002706883242353797,
+    0.008507347665727139
+   ],
+   "risk_upper95_one_sided": 0.008120649494230747,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|CTRI|naive|0.007": {
+   "referral": 0.03209590100541382,
+   "referral_ci": [
+    0.02552204206585884,
+    0.039056457579135895
+   ],
+   "risk": 0.005413766434648105,
+   "risk_ci": [
+    0.002706883242353797,
+    0.008507347665727139
+   ],
+   "risk_upper95_one_sided": 0.008120649494230747,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|CTRI|ltt|0.004": {
+   "referral": 0.2382057231245166,
+   "referral_ci": [
+    0.22235111892223358,
+    0.25483372807502747
+   ],
+   "risk": 0.0015467904098994587,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0030935807153582573
+   ],
+   "risk_upper95_one_sided": 0.0030935807153582573,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|CTRI|crc|0.004": {
+   "referral": 0.1075019334880124,
+   "referral_ci": [
+    0.0959010049700737,
+    0.11948955804109573
+   ],
+   "risk": 0.0030935808197989174,
+   "risk_ci": [
+    0.0011600927682593465,
+    0.005413766484707594
+   ],
+   "risk_upper95_one_sided": 0.00502706877887249,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|CTRI|naive|0.004": {
+   "referral": 0.09590100541376645,
+   "referral_ci": [
+    0.084686778485775,
+    0.10750193148851395
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|CTRI|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|CTRI|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|CTRI|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|ltt|0.007": {
+   "referral": 0.08081979891724667,
+   "referral_ci": [
+    0.07037896662950516,
+    0.0912606343626976
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|crc|0.007": {
+   "referral": 0.034416086620262965,
+   "referral_ci": [
+    0.0274555291980505,
+    0.041763342916965485
+   ],
+   "risk": 0.004640371229698376,
+   "risk_ci": [
+    0.002320185536518693,
+    0.0073472545482218266
+   ],
+   "risk_upper95_one_sided": 0.0069605568423867226,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|naive|0.007": {
+   "referral": 0.030935808197989134,
+   "referral_ci": [
+    0.024361949414014816,
+    0.03789636492729187
+   ],
+   "risk": 0.005027068832173241,
+   "risk_ci": [
+    0.002706883242353797,
+    0.008120649494230747
+   ],
+   "risk_upper95_one_sided": 0.0073472545482218266,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|MSL2D|ltt|0.004": {
+   "referral": 0.17981438515081205,
+   "referral_ci": [
+    0.16511987149715424,
+    0.19489559531211853
+   ],
+   "risk": 0.0015467904098994587,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0030935807153582573
+   ],
+   "risk_upper95_one_sided": 0.0030935807153582573,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|crc|0.004": {
+   "referral": 0.14153132250580047,
+   "referral_ci": [
+    0.12799690663814545,
+    0.15506574511528015
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|naive|0.004": {
+   "referral": 0.1310904872389791,
+   "referral_ci": [
+    0.11832946538925171,
+    0.1442382037639618
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|MSL2D|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|ltt|0.007": {
+   "referral": 0.0699922660479505,
+   "referral_ci": [
+    0.06032482534646988,
+    0.0800464004278183
+   ],
+   "risk": 0.004640371229698376,
+   "risk_ci": [
+    0.002320185536518693,
+    0.0073472545482218266
+   ],
+   "risk_upper95_one_sided": 0.0069605568423867226,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|crc|0.007": {
+   "referral": 0.05413766434648104,
+   "referral_ci": [
+    0.04600734608247877,
+    0.06303171068429947
+   ],
+   "risk": 0.005413766434648105,
+   "risk_ci": [
+    0.002706883242353797,
+    0.008507347665727139
+   ],
+   "risk_upper95_one_sided": 0.0077339522540569305,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|SIG4|naive|0.007": {
+   "referral": 0.05413766434648104,
+   "referral_ci": [
+    0.04600734608247877,
+    0.06303171068429947
+   ],
+   "risk": 0.005413766434648105,
+   "risk_ci": [
+    0.002706883242353797,
+    0.008507347665727139
+   ],
+   "risk_upper95_one_sided": 0.0077339522540569305,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "source|K_ptx|SIG4|ltt|0.004": {
+   "referral": 0.1964423820572312,
+   "referral_ci": [
+    0.18136116862297058,
+    0.21152359247207642
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|crc|0.004": {
+   "referral": 0.11523588553750963,
+   "referral_ci": [
+    0.10286156088113785,
+    0.12799690663814545
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|naive|0.004": {
+   "referral": 0.102861562258314,
+   "referral_ci": [
+    0.0912606343626976,
+    0.1144624873995781
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|crc|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|SIG4|naive|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "source|K_ptx|CTRI_PUBLISHED|clopper_pearson_npv|0.1": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.1
+  },
+  "source|K_ptx|CTRI_PUBLISHED|clopper_pearson_npv|0.075": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.075
+  },
+  "source|K_ptx|CTRI_PUBLISHED|clopper_pearson_npv|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05
+  },
+  "source|K_ptx|CTRI_PUBLISHED|clopper_pearson_npv|0.04": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.04
+  },
+  "source|K_ptx|CTRI_PUBLISHED|clopper_pearson_npv|0.03": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.03
+  },
+  "local|K_ptx|UGATE|local_ltt|0.007": {
+   "referral": 0.18445475638051045,
+   "referral_ci": [
+    0.16937355697155,
+    0.1991492658853531
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|UGATE|local_ltt|0.004": {
+   "referral": 0.6129156999226605,
+   "referral_ci": [
+    0.5947409272193909,
+    0.6310904622077942
+   ],
+   "risk": 0.0015467904098994587,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0030935807153582573
+   ],
+   "risk_upper95_one_sided": 0.002706883242353797,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|UGATE|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|ABN|local_ltt|0.007": {
+   "referral": 0.1442382057231245,
+   "referral_ci": [
+    0.13109049201011658,
+    0.15777261555194855
+   ],
+   "risk": 0.0019334880123743233,
+   "risk_ci": [
+    0.00038669758941978216,
+    0.0038669761270284653
+   ],
+   "risk_upper95_one_sided": 0.0034802784211933613,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|ABN|local_ltt|0.004": {
+   "referral": 0.339907192575406,
+   "referral_ci": [
+    0.3221191167831421,
+    0.35808196663856506
+   ],
+   "risk": 0.0007733952049497294,
+   "risk_ci": [
+    0.0,
+    0.0019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.0019334880635142326,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|ABN|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|MSP|local_ltt|0.007": {
+   "referral": 0.3186388244392885,
+   "referral_ci": [
+    0.30123743414878845,
+    0.3368135988712311
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|MSP|local_ltt|0.004": {
+   "referral": 0.5150812064965198,
+   "referral_ci": [
+    0.496133029460907,
+    0.5340293645858765
+   ],
+   "risk": 0.001160092807424594,
+   "risk_ci": [
+    0.0,
+    0.002706883242353797
+   ],
+   "risk_upper95_one_sided": 0.002320185536518693,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|MSP|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|ENT|local_ltt|0.007": {
+   "referral": 0.1357308584686775,
+   "referral_ci": [
+    0.12296983599662781,
+    0.1488785743713379
+   ],
+   "risk": 0.0027068832173240526,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.00502706877887249
+   ],
+   "risk_upper95_one_sided": 0.004640371073037386,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|ENT|local_ltt|0.004": {
+   "referral": 0.2795823665893271,
+   "referral_ci": [
+    0.2625676691532135,
+    0.2969837486743927
+   ],
+   "risk": 0.001160092807424594,
+   "risk_ci": [
+    0.0,
+    0.002706883242353797
+   ],
+   "risk_upper95_one_sided": 0.002320185536518693,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|ENT|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|AMB|local_ltt|0.007": {
+   "referral": 0.36156225831399846,
+   "referral_ci": [
+    0.3433874845504761,
+    0.38012373447418213
+   ],
+   "risk": 0.005027068832173241,
+   "risk_ci": [
+    0.002706883242353797,
+    0.0077339522540569305
+   ],
+   "risk_upper95_one_sided": 0.0073472545482218266,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_ptx|AMB|local_ltt|0.004": {
+   "referral": 0.637277648878577,
+   "referral_ci": [
+    0.6187161803245544,
+    0.6558391451835632
+   ],
+   "risk": 0.0034802784222737818,
+   "risk_ci": [
+    0.0015467903576791286,
+    0.005800464190542698
+   ],
+   "risk_upper95_one_sided": 0.005413766484707594,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": false
+  },
+  "local|K_ptx|AMB|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|CTRI|local_ltt|0.007": {
+   "referral": 0.1307037896365043,
+   "referral_ci": [
+    0.11794276535511017,
+    0.14385150372982025
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|CTRI|local_ltt|0.004": {
+   "referral": 0.49651972157772617,
+   "referral_ci": [
+    0.4775715470314026,
+    0.5154775500297545
+   ],
+   "risk": 0.0,
+   "risk_ci": [
+    0.0,
+    0.0
+   ],
+   "risk_upper95_one_sided": 0.0,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|CTRI|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|MSL2D|local_ltt|0.007": {
+   "referral": 0.1024748646558391,
+   "referral_ci": [
+    0.09087393432855606,
+    0.11407579481601715
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|MSL2D|local_ltt|0.004": {
+   "referral": 0.3553750966744006,
+   "referral_ci": [
+    0.3372003138065338,
+    0.37393659353256226
+   ],
+   "risk": 0.001160092807424594,
+   "risk_ci": [
+    0.0,
+    0.002706883242353797
+   ],
+   "risk_upper95_one_sided": 0.002320185536518693,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|MSL2D|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|SIG4|local_ltt|0.007": {
+   "referral": 0.22235112142304714,
+   "referral_ci": [
+    0.20610982179641724,
+    0.2382057160139084
+   ],
+   "risk": 0.002320185614849188,
+   "risk_ci": [
+    0.0007733951788395643,
+    0.004253673832863569
+   ],
+   "risk_upper95_one_sided": 0.0038669761270284653,
+   "alpha": 0.007,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|SIG4|local_ltt|0.004": {
+   "referral": 0.5688321732405259,
+   "referral_ci": [
+    0.5498839616775513,
+    0.5877803564071655
+   ],
+   "risk": 0.0007733952049497294,
+   "risk_ci": [
+    0.0,
+    0.0019334880635142326
+   ],
+   "risk_upper95_one_sided": 0.0019334880635142326,
+   "alpha": 0.004,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  },
+  "local|K_ptx|SIG4|local_ltt|0.05": {
+   "referral": 0.0,
+   "referral_ci": [
+    0.0,
+    0.0
+   ],
+   "risk": 0.008894044856921888,
+   "risk_ci": [
+    0.005413766484707594,
+    0.01276102103292942
+   ],
+   "risk_upper95_one_sided": 0.011987625621259212,
+   "alpha": 0.05,
+   "meets_alpha": true,
+   "upper_meets_alpha": true
+  }
+ },
+ "attainment": {
+  "source_ltt": {
+   "cells": 72,
+   "met": 72,
+   "upper_met": 70
+  },
+  "source_crc": {
+   "cells": 72,
+   "met": 72,
+   "upper_met": 63
+  },
+  "source_naive": {
+   "cells": 72,
+   "met": 71,
+   "upper_met": 61
+  },
+  "local_local_ltt": {
+   "cells": 72,
+   "met": 70,
+   "upper_met": 54
+  }
+ }
+}

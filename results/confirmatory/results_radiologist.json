@@ -1,0 +1,408 @@
+{
+  "protocol": "ARG-JMI-R1",
+  "fix": "P8",
+  "created": "2026-12-11 13:06:02",
+  "raw_file_sha256": "9bf491397a2cb2bff79803e7d77be8b820328b82684638db236be86a8bafa061",
+  "backbones": {
+    "A": {
+      "studies": 596,
+      "patients": 268,
+      "kappa": {
+        "No Finding": {
+          "n": 596,
+          "kappa": 0.5276745195088083
+        },
+        "Enlarged Cardiomediastinum": {
+          "n": 562,
+          "kappa": 0.5573907074672177
+        },
+        "Cardiomegaly": {
+          "n": 555,
+          "kappa": 0.9148458057427491
+        },
+        "Lung Opacity": {
+          "n": 583,
+          "kappa": 0.7446965908472581
+        },
+        "Lung Lesion": {
+          "n": 585,
+          "kappa": 0.8164089004308156
+        },
+        "Edema": {
+          "n": 545,
+          "kappa": 0.9205655121076971
+        },
+        "Consolidation": {
+          "n": 572,
+          "kappa": 0.9626826728266541
+        },
+        "Pneumonia": {
+          "n": 498,
+          "kappa": 0.7127081011470913
+        },
+        "Atelectasis": {
+          "n": 557,
+          "kappa": 0.961319149616261
+        },
+        "Pneumothorax": {
+          "n": 584,
+          "kappa": 0.7101736856452147
+        },
+        "Pleural Effusion": {
+          "n": 560,
+          "kappa": 0.9509896317173997
+        },
+        "Pleural Other": {
+          "n": 590,
+          "kappa": 0.5620747850682198
+        },
+        "Fracture": {
+          "n": 594,
+          "kappa": 0.8080420636062925
+        },
+        "Support Devices": {
+          "n": 595,
+          "kappa": 0.8191797011307967
+        }
+      },
+      "answer_all_risk_chexpert": 0.46140939597315433,
+      "answer_all_risk_radiologist": 0.3959731543624161,
+      "primary_rules": {
+        "K_primary|ABN|ltt|0.04": {
+          "risk_chexpert": 0.025167785234899327,
+          "risk_radiologist": 0.018456375838926176,
+          "referral": 0.8859060402684564
+        },
+        "K_primary|ABN|ltt|0.05": {
+          "risk_chexpert": 0.04530201342281879,
+          "risk_radiologist": 0.03355704697986577,
+          "referral": 0.8154362416107382
+        },
+        "K_primary|ABN|ltt|0.08": {
+          "risk_chexpert": 0.12583892617449666,
+          "risk_radiologist": 0.10067114093959731,
+          "referral": 0.6526845637583892
+        },
+        "K_primary|AMB|ltt|0.04": {
+          "risk_chexpert": 0.07885906040268456,
+          "risk_radiologist": 0.06711409395973154,
+          "referral": 0.8221476510067114
+        },
+        "K_primary|AMB|ltt|0.05": {
+          "risk_chexpert": 0.09060402684563758,
+          "risk_radiologist": 0.07885906040268456,
+          "referral": 0.7885906040268457
+        },
+        "K_primary|AMB|ltt|0.08": {
+          "risk_chexpert": 0.1912751677852349,
+          "risk_radiologist": 0.16275167785234898,
+          "referral": 0.598993288590604
+        },
+        "K_primary|CTRI|ltt|0.04": {
+          "risk_chexpert": 0.031879194630872486,
+          "risk_radiologist": 0.025167785234899327,
+          "referral": 0.8473154362416108
+        },
+        "K_primary|CTRI|ltt|0.05": {
+          "risk_chexpert": 0.0436241610738255,
+          "risk_radiologist": 0.031879194630872486,
+          "referral": 0.7986577181208054
+        },
+        "K_primary|CTRI|ltt|0.08": {
+          "risk_chexpert": 0.10906040268456375,
+          "risk_radiologist": 0.09060402684563758,
+          "referral": 0.6526845637583892
+        },
+        "K_primary|ENT|ltt|0.04": {
+          "risk_chexpert": 0.026845637583892617,
+          "risk_radiologist": 0.020134228187919462,
+          "referral": 0.889261744966443
+        },
+        "K_primary|ENT|ltt|0.05": {
+          "risk_chexpert": 0.06040268456375839,
+          "risk_radiologist": 0.050335570469798654,
+          "referral": 0.8187919463087249
+        },
+        "K_primary|ENT|ltt|0.08": {
+          "risk_chexpert": 0.14261744966442952,
+          "risk_radiologist": 0.11577181208053691,
+          "referral": 0.6258389261744967
+        },
+        "K_primary|MSL2D|ltt|0.04": {
+          "risk_chexpert": 0.03859060402684564,
+          "risk_radiologist": 0.031879194630872486,
+          "referral": 0.8590604026845637
+        },
+        "K_primary|MSL2D|ltt|0.05": {
+          "risk_chexpert": 0.05704697986577181,
+          "risk_radiologist": 0.04865771812080537,
+          "referral": 0.8087248322147651
+        },
+        "K_primary|MSL2D|ltt|0.08": {
+          "risk_chexpert": 0.1174496644295302,
+          "risk_radiologist": 0.1040268456375839,
+          "referral": 0.6644295302013423
+        },
+        "K_primary|MSP|ltt|0.04": {
+          "risk_chexpert": 0.07718120805369127,
+          "risk_radiologist": 0.07214765100671142,
+          "referral": 0.7919463087248322
+        },
+        "K_primary|MSP|ltt|0.05": {
+          "risk_chexpert": 0.10234899328859061,
+          "risk_radiologist": 0.09731543624161074,
+          "referral": 0.7365771812080537
+        },
+        "K_primary|MSP|ltt|0.08": {
+          "risk_chexpert": 0.16946308724832215,
+          "risk_radiologist": 0.14597315436241612,
+          "referral": 0.5855704697986577
+        },
+        "K_primary|SIG4|ltt|0.04": {
+          "risk_chexpert": 0.025167785234899327,
+          "risk_radiologist": 0.020134228187919462,
+          "referral": 0.8674496644295302
+        },
+        "K_primary|SIG4|ltt|0.05": {
+          "risk_chexpert": 0.03691275167785235,
+          "risk_radiologist": 0.028523489932885907,
+          "referral": 0.8120805369127517
+        },
+        "K_primary|SIG4|ltt|0.08": {
+          "risk_chexpert": 0.12080536912751678,
+          "risk_radiologist": 0.10067114093959731,
+          "referral": 0.587248322147651
+        },
+        "K_primary|UGATE_eqrisk_ABN95|ltt|0.005247225025227043": {
+          "risk_chexpert": 0.0,
+          "risk_radiologist": 0.0,
+          "referral": 0.988255033557047
+        },
+        "K_primary|UGATE_eqrisk_ABN99|ltt|0.0010090817356205853": {
+          "risk_chexpert": 0.0,
+          "risk_radiologist": 0.0,
+          "referral": 0.9983221476510067
+        },
+        "K_primary|UGATE|ltt|0.04": {
+          "risk_chexpert": 0.020134228187919462,
+          "risk_radiologist": 0.016778523489932886,
+          "referral": 0.87751677852349
+        },
+        "K_primary|UGATE|ltt|0.05": {
+          "risk_chexpert": 0.03523489932885906,
+          "risk_radiologist": 0.028523489932885907,
+          "referral": 0.8288590604026845
+        },
+        "K_primary|UGATE|ltt|0.08": {
+          "risk_chexpert": 0.1342281879194631,
+          "risk_radiologist": 0.10234899328859061,
+          "referral": 0.5654362416107382
+        }
+      },
+      "columns_mapped": {
+        "Lung Opacity": "Airspace Opacity"
+      },
+      "rows_in_file": 687
+    },
+    "B": {
+      "studies": 596,
+      "patients": 268,
+      "kappa": {
+        "No Finding": {
+          "n": 596,
+          "kappa": 0.5276745195088083
+        },
+        "Enlarged Cardiomediastinum": {
+          "n": 562,
+          "kappa": 0.5573907074672177
+        },
+        "Cardiomegaly": {
+          "n": 555,
+          "kappa": 0.9148458057427491
+        },
+        "Lung Opacity": {
+          "n": 583,
+          "kappa": 0.7446965908472581
+        },
+        "Lung Lesion": {
+          "n": 585,
+          "kappa": 0.8164089004308156
+        },
+        "Edema": {
+          "n": 545,
+          "kappa": 0.9205655121076971
+        },
+        "Consolidation": {
+          "n": 572,
+          "kappa": 0.9626826728266541
+        },
+        "Pneumonia": {
+          "n": 498,
+          "kappa": 0.7127081011470913
+        },
+        "Atelectasis": {
+          "n": 557,
+          "kappa": 0.961319149616261
+        },
+        "Pneumothorax": {
+          "n": 584,
+          "kappa": 0.7101736856452147
+        },
+        "Pleural Effusion": {
+          "n": 560,
+          "kappa": 0.9509896317173997
+        },
+        "Pleural Other": {
+          "n": 590,
+          "kappa": 0.5620747850682198
+        },
+        "Fracture": {
+          "n": 594,
+          "kappa": 0.8080420636062925
+        },
+        "Support Devices": {
+          "n": 595,
+          "kappa": 0.8191797011307967
+        }
+      },
+      "answer_all_risk_chexpert": 0.40604026845637586,
+      "answer_all_risk_radiologist": 0.3389261744966443,
+      "primary_rules": {
+        "K_primary|ABN|ltt|0.04": {
+          "risk_chexpert": 0.050335570469798654,
+          "risk_radiologist": 0.03691275167785235,
+          "referral": 0.8137583892617449
+        },
+        "K_primary|ABN|ltt|0.05": {
+          "risk_chexpert": 0.06375838926174497,
+          "risk_radiologist": 0.053691275167785234,
+          "referral": 0.7567114093959731
+        },
+        "K_primary|ABN|ltt|0.08": {
+          "risk_chexpert": 0.1476510067114094,
+          "risk_radiologist": 0.13087248322147652,
+          "referral": 0.5570469798657718
+        },
+        "K_primary|AMB|ltt|0.04": {
+          "risk_chexpert": 0.07718120805369127,
+          "risk_radiologist": 0.07718120805369127,
+          "referral": 0.8104026845637584
+        },
+        "K_primary|AMB|ltt|0.05": {
+          "risk_chexpert": 0.09731543624161074,
+          "risk_radiologist": 0.09228187919463088,
+          "referral": 0.761744966442953
+        },
+        "K_primary|AMB|ltt|0.08": {
+          "risk_chexpert": 0.18288590604026847,
+          "risk_radiologist": 0.1593959731543624,
+          "referral": 0.5704697986577181
+        },
+        "K_primary|CTRI|ltt|0.04": {
+          "risk_chexpert": 0.050335570469798654,
+          "risk_radiologist": 0.03859060402684564,
+          "referral": 0.7869127516778524
+        },
+        "K_primary|CTRI|ltt|0.05": {
+          "risk_chexpert": 0.06040268456375839,
+          "risk_radiologist": 0.04697986577181208,
+          "referral": 0.7516778523489933
+        },
+        "K_primary|CTRI|ltt|0.08": {
+          "risk_chexpert": 0.1342281879194631,
+          "risk_radiologist": 0.11241610738255034,
+          "referral": 0.6090604026845637
+        },
+        "K_primary|ENT|ltt|0.04": {
+          "risk_chexpert": 0.03691275167785235,
+          "risk_radiologist": 0.028523489932885907,
+          "referral": 0.8271812080536913
+        },
+        "K_primary|ENT|ltt|0.05": {
+          "risk_chexpert": 0.053691275167785234,
+          "risk_radiologist": 0.0436241610738255,
+          "referral": 0.7835570469798658
+        },
+        "K_primary|ENT|ltt|0.08": {
+          "risk_chexpert": 0.12248322147651007,
+          "risk_radiologist": 0.09899328859060402,
+          "referral": 0.5922818791946309
+        },
+        "K_primary|MSL2D|ltt|0.04": {
+          "risk_chexpert": 0.03523489932885906,
+          "risk_radiologist": 0.025167785234899327,
+          "referral": 0.8406040268456376
+        },
+        "K_primary|MSL2D|ltt|0.05": {
+          "risk_chexpert": 0.053691275167785234,
+          "risk_radiologist": 0.03523489932885906,
+          "referral": 0.7869127516778524
+        },
+        "K_primary|MSL2D|ltt|0.08": {
+          "risk_chexpert": 0.1476510067114094,
+          "risk_radiologist": 0.10738255033557047,
+          "referral": 0.5654362416107382
+        },
+        "K_primary|MSP|ltt|0.04": {
+          "risk_chexpert": 0.06711409395973154,
+          "risk_radiologist": 0.0587248322147651,
+          "referral": 0.8087248322147651
+        },
+        "K_primary|MSP|ltt|0.05": {
+          "risk_chexpert": 0.09731543624161074,
+          "risk_radiologist": 0.08389261744966443,
+          "referral": 0.7231543624161074
+        },
+        "K_primary|MSP|ltt|0.08": {
+          "risk_chexpert": 0.18120805369127516,
+          "risk_radiologist": 0.1476510067114094,
+          "referral": 0.5083892617449665
+        },
+        "K_primary|SIG4|ltt|0.04": {
+          "risk_chexpert": 0.06040268456375839,
+          "risk_radiologist": 0.03523489932885906,
+          "referral": 0.7399328859060403
+        },
+        "K_primary|SIG4|ltt|0.05": {
+          "risk_chexpert": 0.09060402684563758,
+          "risk_radiologist": 0.06375838926174497,
+          "referral": 0.6442953020134228
+        },
+        "K_primary|SIG4|ltt|0.08": {
+          "risk_chexpert": 0.16610738255033558,
+          "risk_radiologist": 0.11241610738255034,
+          "referral": 0.4412751677852349
+        },
+        "K_primary|UGATE_eqrisk_ABN95|ltt|0.004843592330978809": {
+          "risk_chexpert": 0.0016778523489932886,
+          "risk_radiologist": 0.0,
+          "referral": 0.9865771812080537
+        },
+        "K_primary|UGATE_eqrisk_ABN99|ltt|0.0008072653884964682": {
+          "risk_chexpert": 0.0,
+          "risk_radiologist": 0.0,
+          "referral": 0.9983221476510067
+        },
+        "K_primary|UGATE|ltt|0.04": {
+          "risk_chexpert": 0.06375838926174497,
+          "risk_radiologist": 0.0436241610738255,
+          "referral": 0.7567114093959731
+        },
+        "K_primary|UGATE|ltt|0.05": {
+          "risk_chexpert": 0.08892617449664429,
+          "risk_radiologist": 0.05536912751677853,
+          "referral": 0.674496644295302
+        },
+        "K_primary|UGATE|ltt|0.08": {
+          "risk_chexpert": 0.1593959731543624,
+          "risk_radiologist": 0.11409395973154363,
+          "referral": 0.46308724832214765
+        }
+      },
+      "columns_mapped": {
+        "Lung Opacity": "Airspace Opacity"
+      },
+      "rows_in_file": 687
+    }
+  }
+}

@@ -1,0 +1,4 @@
+cohort,studies,patients,answer-all critical-miss risk (A)
+MIMIC primary test,7971,7971,0.1645
+MIMIC official test,3037,289,0.3655
+NIH ChestX-ray14 official test (external),2586,2586,0.0483

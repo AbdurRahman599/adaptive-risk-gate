@@ -1,0 +1,49 @@
+backbone,target,method,referral,risk (report labels),risk (radiologist labels)
+A,0.08,uncertainty gate,0.565,0.1342,0.1023
+A,0.08,abnormality triage,0.653,0.1258,0.1007
+A,0.08,maximum softmax probability,0.586,0.1695,0.1460
+A,0.08,mean entropy,0.626,0.1426,0.1158
+A,0.08,conformal ambiguity,0.599,0.1913,0.1628
+A,0.08,conformal triage,0.653,0.1091,0.0906
+A,0.08,learning to defer,0.664,0.1174,0.1040
+A,0.08,four-signal gate,0.587,0.1208,0.1007
+A,0.05,uncertainty gate,0.829,0.0352,0.0285
+A,0.05,abnormality triage,0.815,0.0453,0.0336
+A,0.05,maximum softmax probability,0.737,0.1023,0.0973
+A,0.05,mean entropy,0.819,0.0604,0.0503
+A,0.05,conformal ambiguity,0.789,0.0906,0.0789
+A,0.05,conformal triage,0.799,0.0436,0.0319
+A,0.05,learning to defer,0.809,0.0570,0.0487
+A,0.05,four-signal gate,0.812,0.0369,0.0285
+A,0.04,uncertainty gate,0.878,0.0201,0.0168
+A,0.04,abnormality triage,0.886,0.0252,0.0185
+A,0.04,maximum softmax probability,0.792,0.0772,0.0721
+A,0.04,mean entropy,0.889,0.0268,0.0201
+A,0.04,conformal ambiguity,0.822,0.0789,0.0671
+A,0.04,conformal triage,0.847,0.0319,0.0252
+A,0.04,learning to defer,0.859,0.0386,0.0319
+A,0.04,four-signal gate,0.867,0.0252,0.0201
+B,0.08,uncertainty gate,0.463,0.1594,0.1141
+B,0.08,abnormality triage,0.557,0.1477,0.1309
+B,0.08,maximum softmax probability,0.508,0.1812,0.1477
+B,0.08,mean entropy,0.592,0.1225,0.0990
+B,0.08,conformal ambiguity,0.570,0.1829,0.1594
+B,0.08,conformal triage,0.609,0.1342,0.1124
+B,0.08,learning to defer,0.565,0.1477,0.1074
+B,0.08,four-signal gate,0.441,0.1661,0.1124
+B,0.05,uncertainty gate,0.674,0.0889,0.0554
+B,0.05,abnormality triage,0.757,0.0638,0.0537
+B,0.05,maximum softmax probability,0.723,0.0973,0.0839
+B,0.05,mean entropy,0.784,0.0537,0.0436
+B,0.05,conformal ambiguity,0.762,0.0973,0.0923
+B,0.05,conformal triage,0.752,0.0604,0.0470
+B,0.05,learning to defer,0.787,0.0537,0.0352
+B,0.05,four-signal gate,0.644,0.0906,0.0638
+B,0.04,uncertainty gate,0.757,0.0638,0.0436
+B,0.04,abnormality triage,0.814,0.0503,0.0369
+B,0.04,maximum softmax probability,0.809,0.0671,0.0587
+B,0.04,mean entropy,0.827,0.0369,0.0285
+B,0.04,conformal ambiguity,0.810,0.0772,0.0772
+B,0.04,conformal triage,0.787,0.0503,0.0386
+B,0.04,learning to defer,0.841,0.0352,0.0252
+B,0.04,four-signal gate,0.740,0.0604,0.0352

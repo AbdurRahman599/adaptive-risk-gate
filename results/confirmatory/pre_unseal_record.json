@@ -1,0 +1,26 @@
+{
+  "protocol": "ARG-JMI-R1",
+  "created": "2026-12-11 11:51:55",
+  "files": {
+    "decisions_A_PRIMARY_TEST.npz": {
+      "sha256": "503faa8d7005ac8d44229d7617eb8b6264064c863d1da7ce0de74cd15a8391b3",
+      "n": 7971,
+      "rules": 429
+    },
+    "decisions_A_SECONDARY_TEST.npz": {
+      "sha256": "79a044e1654e7fb3c14cfbc371427eb9dd8582238899ec58994a1bb690e7d99e",
+      "n": 3037,
+      "rules": 429
+    },
+    "decisions_B_PRIMARY_TEST.npz": {
+      "sha256": "2d81583e1283f1dc16b0720a41f28e178a8226ae27d373df54484973b3066262",
+      "n": 7971,
+      "rules": 429
+    },
+    "decisions_B_SECONDARY_TEST.npz": {
+      "sha256": "411c548a2a9c12c1b5e83534184ad25a332b3822398f6c3f628d62f041be0dd1",
+      "n": 3037,
+      "rules": 429
+    }
+  }
+}

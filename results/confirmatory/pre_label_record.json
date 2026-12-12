@@ -1,0 +1,21 @@
+{
+ "decisions_sha256": "7108256aa3a15f88739c74132e066c86f9b818ed514467cc62ebe0c5161efa74",
+ "n_rules": 309,
+ "cohort": {
+  "n_test_all": 2797,
+  "n_test_excluded_exploratory": 211,
+  "n_test": 2586,
+  "n_recal": 5789,
+  "encoder_check": {
+   "n_same_images": 211,
+   "max_abs_diff": 1.52587890625e-05,
+   "min_cosine": 0.9999998211860657
+  },
+  "recal_answer_all_risk": {
+   "K_primary": 0.04698566246329245,
+   "K_earlier4": 0.027984107790637414,
+   "K_ptx": 0.009673518742442563
+  }
+ },
+ "local_rules_sha256": "947fa79b780d13e725a8d1791cbace7dfb8c506dc22168a0778b6558d4eee944"
+}

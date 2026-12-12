@@ -1,0 +1,5 @@
+backbone,standard practice,referral,risk,uncertainty gate equal-risk (naive) referral,uncertainty gate equal-risk (naive) risk,uncertainty gate equal-risk (ltt) referral,uncertainty gate equal-risk (ltt) risk
+A,ABN95 (fixed TUNE threshold),0.795,0.0028,0.754,0.0034,0.824,0.0019
+A,ABN99 (fixed TUNE threshold),0.944,0.0001,0.898,0.0011,0.967,0.0004
+B,ABN95 (fixed TUNE threshold),0.785,0.0023,0.748,0.0041,0.790,0.0028
+B,ABN99 (fixed TUNE threshold),0.943,0.0003,0.919,0.0006,0.981,0.0004

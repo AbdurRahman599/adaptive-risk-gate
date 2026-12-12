@@ -1,0 +1,15 @@
+finding,studies,kappa
+No Finding,596,0.528
+Enlarged Cardiomediastinum,562,0.557
+Cardiomegaly,555,0.915
+Lung Opacity,583,0.745
+Lung Lesion,585,0.816
+Edema,545,0.921
+Consolidation,572,0.963
+Pneumonia,498,0.713
+Atelectasis,557,0.961
+Pneumothorax,584,0.710
+Pleural Effusion,560,0.951
+Pleural Other,590,0.562
+Fracture,594,0.808
+Support Devices,595,0.819

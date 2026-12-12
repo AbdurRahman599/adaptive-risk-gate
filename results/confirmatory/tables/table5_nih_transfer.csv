@@ -1,0 +1,25 @@
+target,method,source referral,source risk,local referral,local risk,local upper 95%
+0.08,uncertainty gate,0.101,0.0209,0.000,0.0483,0.0553
+0.08,abnormality triage,0.109,0.0232,0.000,0.0483,0.0553
+0.08,maximum softmax probability,0.219,0.0247,0.000,0.0483,0.0553
+0.08,mean entropy,0.109,0.0224,0.000,0.0483,0.0553
+0.08,conformal ambiguity,0.496,0.0178,0.000,0.0483,0.0553
+0.08,conformal triage,0.122,0.0217,0.000,0.0483,0.0553
+0.08,learning to defer,0.314,0.0085,0.000,0.0483,0.0553
+0.08,four-signal gate,0.188,0.0131,0.000,0.0483,0.0553
+0.05,uncertainty gate,0.176,0.0135,0.010,0.0449,0.0518
+0.05,abnormality triage,0.163,0.0151,0.026,0.0437,0.0507
+0.05,maximum softmax probability,0.330,0.0166,0.021,0.0449,0.0518
+0.05,mean entropy,0.184,0.0143,0.024,0.0410,0.0476
+0.05,conformal ambiguity,0.746,0.0101,0.024,0.0476,0.0545
+0.05,conformal triage,0.175,0.0131,0.026,0.0464,0.0534
+0.05,learning to defer,0.603,0.0027,0.019,0.0441,0.0510
+0.05,four-signal gate,0.262,0.0104,0.022,0.0422,0.0487
+0.04,uncertainty gate,0.206,0.0124,0.081,0.0244,0.0298
+0.04,abnormality triage,0.218,0.0116,0.102,0.0251,0.0302
+0.04,maximum softmax probability,0.385,0.0128,0.139,0.0344,0.0406
+0.04,mean entropy,0.230,0.0108,0.094,0.0259,0.0313
+0.04,conformal ambiguity,0.802,0.0077,0.139,0.0391,0.0456
+0.04,conformal triage,0.211,0.0124,0.106,0.0247,0.0298
+0.04,learning to defer,0.771,0.0019,0.089,0.0294,0.0352
+0.04,four-signal gate,0.312,0.0089,0.078,0.0286,0.0340

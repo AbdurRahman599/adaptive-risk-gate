@@ -1,0 +1,30 @@
+{
+ "runtime": {
+  "torch": "2.14.1+cpu",
+  "open_clip": "2.32.0",
+  "transformers": "4.51.3",
+  "device": "cpu",
+  "precision": "float32; TF32 disabled"
+ },
+ "mimic_runtime": {
+  "torch": "2.14.1+cu130",
+  "open_clip": "2.32.0",
+  "transformers": "4.51.3",
+  "device": "cuda",
+  "precision": "float32; TF32 disabled"
+ },
+ "build_tag_difference": {
+  "torch": [
+   "2.14.1+cu130",
+   "2.14.1+cpu"
+  ]
+ },
+ "biomedclip_commit": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+ "n": 2797,
+ "embeddings_sha256": "73fb599160c4bcb8a9d1b78d4fb313adbd2a558013e900d1192933e523fd611c",
+ "code_sha256": {
+  "14b_nih_embed.py": "a11829e73a4cfc946c782090afe4167a8fce9d11c7d335dc7f94cad8c573d533",
+  "r1_fetch_embed.py": "05cf1d1c2a15850dd2abd537480322b96e1ee41f9d2be19415c270889bae9cd7",
+  "r1_common.py": "11b99ee5f15741918e2f987eed3382757022fe0741375ff08908fd3018094640"
+ }
+}

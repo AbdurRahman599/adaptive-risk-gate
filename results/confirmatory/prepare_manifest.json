@@ -1,0 +1,45 @@
+{
+  "protocol": "ARG-JMI-R1",
+  "step": "10b_prepare",
+  "created_utc": "2026-12-08T06:57:59Z",
+  "code_sha256": {
+    "r1_fetch_embed.py": "7c7054a1be8f11d7acf1e085155a76dfe9a4ea1733b7f9477fcd89a3e6a47600",
+    "r1_common.py": "11b99ee5f15741918e2f987eed3382757022fe0741375ff08908fd3018094640"
+  },
+  "seal_test_list_sha256": "83497e10899c29930e065c4ab022f54feb4b00a332598d7a209cd7bece528f0e",
+  "studies_per_role": {
+    "PRIMARY_TEST": 8000,
+    "CALIBRATION": 5000,
+    "GATE_FIT": 5000,
+    "TUNE": 487,
+    "SECONDARY_TEST": 3041,
+    "FIT": 67605
+  },
+  "patients_per_role": {
+    "FIT": 19962,
+    "TUNE": 487,
+    "GATE_FIT": 5000,
+    "CALIBRATION": 5000,
+    "PRIMARY_TEST": 8000,
+    "SECONDARY_TEST": 289
+  },
+  "exposed_not_in_train": 463,
+  "labels_routed": {
+    "chexpert:dev": 107695,
+    "chexpert:sealed": 31910,
+    "negbio:dev": 107695,
+    "negbio:sealed": 31910,
+    "radiologist_report:skipped_header_mismatch": 1
+  },
+  "sha256": {
+    "split": "515997bd6649045d7443d60c59a4ce9f6cca6c478871b8f2fb13454462bedb2f",
+    "metadata": "6a3748ce77724c0dfe7d2def8f47643e989e3bbf0795bc13b89c1578e1649d6b",
+    "chexpert": "8a827c9adfd17dc4c94b129b6a007e55d4f75af6e7686441eb386c5ff6d1ddde",
+    "negbio": "22000d42f7b75aad764e87c129b4395804b25e340cc0d643d9f29b60dc404623",
+    "testset_labeled": "9bf491397a2cb2bff79803e7d77be8b820328b82684638db236be86a8bafa061",
+    "reports_zip": "8c654ccfa6d94a45a234ab54cce4ae404b8d0597ad09ea7242a83df46575fbeb",
+    "plan": "e7b75fecc37b8e1c37b29857089fbbb1e6fbf541de947bd3da22bdeefb46bb26",
+    "labels_dev": "00caa99cfa2ad03f8bc650a7503ba28c3d4388c2d3717fff1b0cbcae40a5949c",
+    "labels_sealed_test": "a2bbe2a433c69a7082d36e283e141205daafb14926e0c1817121c82b31ac711e"
+  }
+}

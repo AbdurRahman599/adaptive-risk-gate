@@ -1,0 +1,17 @@
+cohort,calibrator,cells met / total
+A / MIMIC primary test,Learn then Test,135 / 136
+A / MIMIC primary test,conformal risk control,89 / 136
+A / MIMIC primary test,empirical threshold,79 / 136
+A / MIMIC official test,Learn then Test,69 / 136
+A / MIMIC official test,conformal risk control,49 / 136
+A / MIMIC official test,empirical threshold,48 / 136
+B / MIMIC primary test,Learn then Test,136 / 136
+B / MIMIC primary test,conformal risk control,113 / 136
+B / MIMIC primary test,empirical threshold,109 / 136
+B / MIMIC official test,Learn then Test,67 / 136
+B / MIMIC official test,conformal risk control,41 / 136
+B / MIMIC official test,empirical threshold,40 / 136
+A / NIH external,"source thresholds, Learn then Test",72 / 72 (upper bound 70)
+A / NIH external,"source thresholds, CRC",72 / 72 (upper bound 63)
+A / NIH external,"source thresholds, empirical",71 / 72 (upper bound 61)
+A / NIH external,local Learn then Test,70 / 72 (upper bound 54)
