@@ -1,0 +1,46 @@
+PRE-TEST ADDENDUM (ARG-JMI-R1), filed before any test label was read and before any test patient was scored.
+
+Registered protocol: ARG-JMI-R1_protocol_v2.pdf, sha256 4724eddc5334a20b0b61292487a453481671ce91fd1ae63a9fd9892abe347d44
+A byte-identical public copy of the PDF will be deposited on Zenodo (CC BY 4.0). Anyone can check it against the sha256 above.
+
+Code frozen at git commit 65b7f12397bac5114fedbd90e3db36feb52dd1c3 (tag protocol-locked).
+Code files (sha256):
+  r1_common.py  11b99ee5f15741918e2f987eed3382757022fe0741375ff08908fd3018094640
+  r1_fit_calibrate.py  c0626d7eb6015b7b510186b54e018d20167301acdf3982bb31b1be2130000bf5
+  r1_locked_test.py  c13199c7adf7eb08bbe8dcc42e6d97cb4ffb9c4171e81cccedc10e691a062443
+
+Development results frozen in step 12 (2026-12-11, started 10:23:51 UTC, after the 09:53 UTC approval of protocol v2):
+  fit12/targets.json  fd2fa85193a89274952b2f7b5c096db4b855dbb4cc00c51a571ad3e231269196
+  fit12/bundle.joblib  2c7f450d3b2dcefe011738ed82e4174928eb400a4e197479d45fbd94ac1fa791
+  fit12/thresholds.json  e26086635c6d66570cb7e28fbeeab2d21d0de35596f53bb7d0ffc2fec05599fc
+  fit12/calibration_report.json  43bb5170660ea278751f9ff9c2a1153736de8a71fbbcc1c11c1b855e206569f1
+Targets (targets.json): r0 = 0.160464 (Backbone A, answer-all critical-miss rate on GATE_FIT);
+  alpha1 = 0.08 (primary), alpha2 = 0.04, alpha3 = 0.05.
+  Sensitivity critical sets: earlier4 0.06/0.03/0.05; pneumothorax only 0.007/0.004/0.05. Burden targets 0.01-0.04.
+Development counts: FIT 59,910 studies; TUNE 487; GATE_FIT 4,998; CALIBRATION 4,955.
+
+Test inputs to be scored (label-free features, sha256):
+  PRIMARY_TEST.npz  fea4560c8634a92c3d95ed7c035530d6efb1d4cca8359132277c32a799a8fbbd
+  PRIMARY_TEST_dense.npy  a1fd6b0d079e8de60aca1e0ae53f44aa1f504071c89b44d12e57e91901238d6b
+  SECONDARY_TEST.npz  93d4b58526b3c2500d9de6bd478f88cfe1fafa3341a6da218ede7eeb016f8c09
+  SECONDARY_TEST_dense.npy  0421edb6d26ad3b498f82f29dd55aca5184c2cf07f7288509130e3dca4ef66f6
+PRIMARY_TEST 7,971 patients (29 of 8,000 images unavailable); SECONDARY_TEST 3,037 studies / 289 patients.
+
+Locked-test procedure (r1_locked_test.py):
+  1. Verify all hashes above, the library versions of step 12, and this approved OSF update.
+  2. Apply every frozen rule to the test roles without labels; save and hash the decisions.
+  3. Write an unseal log, then open the sealed labels.
+  4. Compute endpoints and H1-H3 exactly as in protocol Sections 10-11. The primary test is scored once; any rerun keeps all results.
+
+Deviations and notes (full log in the repository at revision/protocol_deviations_log.md):
+  D1 4,068 PRIMARY_TEST images embedded (label-free) before the first registration (disclosed in Section 0).
+  D2 The exploratory selective-history-request supplement (13.5) is not run.
+  D3 Step 12 ran on Colab CPU (Python 3.13.18, numpy 2.4.6, scikit-learn 1.6.1).
+  N1/N2 Heads at grid edges: Backbone A image-only C = 0.1; Backbone B image-only C = 1e-4 (reported).
+  Implementation details fixed now:
+    - bootstrap percentile bounds;
+    - H3 p-value formula;
+    - subgroup race/age derivation from MIMIC-IV 3.1;
+    - kappa only for findings with at least 20 studies;
+    - conformal triage as published judged only against its own conditional target.
+External cohorts (Section 13.2) will follow Section 13.2 with no free parameters. Any implementation choice made after this addendum is logged as a deviation.
