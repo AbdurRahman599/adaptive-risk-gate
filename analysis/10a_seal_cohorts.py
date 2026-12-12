@@ -34,7 +34,7 @@ FRONTAL = ("PA", "AP")
 LABEL_FILE_PATTERN = re.compile(r"chexpert|negbio|test-set-labeled", re.IGNORECASE)
 SUBJECT_IN_PATH = re.compile(r"/p\d{2}/p(\d{8})(?:/|$)")
 
-# Ledgers of previously exposed patients, relative to the D:\Research root.
+# Ledgers of previously exposed patients, relative to the --research data root.
 CSV_LEDGERS = {
     "legacy_exclusions_14142": "analysis_20261016/v12_reconciliation/historical_patient_exclusions_PRIVATE.csv",
     "requested_DEVELOPMENT": "analysis_20261016/v12_source_cohort_requested_subjects__DEVELOPMENT.csv",

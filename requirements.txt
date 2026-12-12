@@ -1,11 +1,17 @@
 # Analysis code (analysis/). Versions recorded in the run manifests.
 # Model fitting and the locked evaluation (steps 12-13, 14c-d): Python 3.13
 numpy==2.4.6
+scipy
 scikit-learn==1.6.1
 joblib==1.6.0
 matplotlib
-# Encoders (steps 10b, 14b); the CUDA or CPU build of the same torch release
+# The selftests and step 15 also run on older numpy, scipy and scikit-learn releases.
+# Encoders and downloads (steps 10b, 11, 14a-b). MIMIC roles embedded after the runtime move used
+# torch 2.11.0 (deviation P9); the pinned weights and preprocessing were unchanged.
 torch==2.14.1
+torchvision
 open_clip_torch==2.32.0
 transformers==4.51.3
 pillow
+requests
+huggingface_hub
