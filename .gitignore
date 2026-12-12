@@ -1,0 +1,11 @@
+*.npy
+*.npz
+*.pt
+*.parquet
+*.gz
+.ipynb_checkpoints/
+__pycache__/
+
+# Patient-level files must never be committed (revision protocol)
+*PRIVATE*
+sealed/

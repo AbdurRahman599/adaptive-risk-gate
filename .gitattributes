@@ -1,0 +1,6 @@
+# Analysis code is hashed byte-for-byte in the OSF addendum: store it exactly as run (no EOL conversion).
+analysis/*.py -text
+analysis/*.ipynb -text
+# Aggregate results and protocol files are quoted by sha256: keep them byte-exact.
+results/confirmatory/** -text
+protocol/** -text
